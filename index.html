@@ -1,619 +1,549 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="color-scheme" content="light dark" />
-  <title>Shridhar | LLM Pre-training, Post-training &amp; RL</title>
-  <meta name="description" content="Shridhar (Kumar Shridhar), Research Scientist at Datadog. LLM pre-training with Apertus, post-training, asynchronous RL, and long-horizon agents. ETH Zurich PhD." />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Shridhar | LLM post-training, RL and long-horizon agents</title>
+  <meta name="description" content="I’m Shridhar, a research scientist at Datadog in New York. I work on LLM post-training, RL and long-horizon agents. Here’s how I got here, in dots." />
   <meta name="author" content="Shridhar" />
   <link rel="canonical" href="https://kumar-shridhar.github.io/" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
-  <meta name="theme-color" content="#F6F1E8" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#FFFFFF" />
 
   <meta property="og:type" content="profile" />
-  <meta property="og:title" content="Shridhar | LLM Pre-training, Post-training &amp; RL" />
-  <meta property="og:description" content="Research Scientist at Datadog and ETH Zurich PhD. Pre-training with Apertus; post-training, asynchronous reinforcement learning, and long-horizon agents." />
+  <meta property="og:title" content="Hi, I’m Shridhar. I teach machines…" />
+  <meta property="og:description" content="I’m Shridhar, a research scientist at Datadog in New York. I work on LLM post-training, RL and long-horizon agents. Here’s how I got here, in dots." />
   <meta property="og:url" content="https://kumar-shridhar.github.io/" />
-  <meta property="og:image" content="https://kumar-shridhar.github.io/images/main_pic.jpg" />
-  <meta property="og:image:alt" content="Shridhar at Glacier 3000 in the Swiss Alps" />
+  <meta property="og:image" content="https://kumar-shridhar.github.io/images/share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="A portrait of Shridhar in a beanie and sunglasses, painted in colored dots, next to the words: I teach machines" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:creator" content="@JupyterAI" />
-  <meta name="twitter:title" content="Shridhar | LLM Pre-training, Post-training &amp; RL" />
-  <meta name="twitter:description" content="Research Scientist at Datadog and ETH Zurich PhD. Pre-training with Apertus; post-training, asynchronous reinforcement learning, and long-horizon agents." />
-  <meta name="twitter:image" content="https://kumar-shridhar.github.io/images/main_pic.jpg" />
+  <meta name="twitter:title" content="Hi, I’m Shridhar. I teach machines…" />
+  <meta name="twitter:description" content="I’m Shridhar, a research scientist at Datadog in New York. I work on LLM post-training, RL and long-horizon agents. Here’s how I got here, in dots." />
+  <meta name="twitter:image" content="https://kumar-shridhar.github.io/images/share.jpg" />
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfilePage",
-    "@id": "https://kumar-shridhar.github.io/#profile",
-    "url": "https://kumar-shridhar.github.io/",
-    "name": "Shridhar - Research Scientist",
-    "dateModified": "2026-09-24",
-    "inLanguage": "en",
-    "mainEntity": {
-    "@type": "Person",
-    "@id": "https://kumar-shridhar.github.io/#person",
-    "name": "Shridhar",
-    "alternateName": ["Kumar Shridhar", "Shridhar Kumar"],
-    "jobTitle": "Research Scientist",
-    "description": "Research Scientist at Datadog working on LLM post-training, asynchronous reinforcement learning, and long-horizon agents. Contributed to pre-training Apertus 8B and 70B through the Swiss AI Initiative. ETH Zurich PhD research in planning, reasoning, distillation, and refinement, with prior work at Meta FAIR, Microsoft Research, and Ema AI.",
-    "worksFor": { "@type": "Organization", "name": "Datadog", "url": "https://www.datadoghq.com/" },
-    "homeLocation": { "@type": "City", "name": "New York City" },
-    "alumniOf": { "@type": "CollegeOrUniversity", "name": "ETH Zurich", "url": "https://ethz.ch/" },
-    "email": "mailto:shridhar.stark@gmail.com",
-    "image": "https://kumar-shridhar.github.io/images/main_pic.jpg",
-    "knowsAbout": [
-      "Large Language Models",
-      "Foundation Models",
-      "Pre-training",
-      "Post-training",
-      "Reinforcement Learning",
-      "Asynchronous Reinforcement Learning",
-      "Long-horizon Agents",
-      "Knowledge Distillation",
-      "Verifiers",
-      "Distributed Training",
-      "Evaluation",
-      "AI Infrastructure"
-    ],
-    "url": "https://kumar-shridhar.github.io/",
-    "sameAs": [
-      "https://twitter.com/JupyterAI",
-      "https://github.com/kumar-shridhar",
-      "https://www.linkedin.com/in/kumar-shridhar",
-      "https://scholar.google.com/citations?user=rR2qicwAAAAJ&hl=en"
-    ]
-    }
-  }
-  </script>
-
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='12' fill='%23141413'/%3E%3Ctext x='50' y='62' font-family='Arial, sans-serif' font-size='42' font-weight='900' text-anchor='middle' fill='%23E5A72F'%3ES%3C/text%3E%3C/svg%3E" />
-  <script>
-    (function () {
-      var theme;
-      try { theme = localStorage.getItem("shridhar-academic-theme"); } catch (e) {}
-      if (theme !== "dark" && theme !== "light") {
-        theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-      }
-      document.documentElement.setAttribute("data-theme", theme);
-    })();
-  </script>
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="icon" type="image/png" sizes="64x64" href="images/icon-64.png" />
+  <link rel="apple-touch-icon" href="images/icon-180.png" />
+  <link rel="alternate" type="text/plain" href="llms.txt" title="Text profile" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..900&family=Inter:wght@400..900&family=JetBrains+Mono:wght@400..900&display=swap" rel="stylesheet" />
-  <link rel="alternate" type="text/plain" href="llms.txt" title="LLM-readable research profile" />
-  <link rel="preload" as="image" type="image/webp" imagesrcset="images/main_pic-640.webp 640w, images/main_pic-960.webp 960w, images/main_pic-1320.webp 1320w" imagesizes="(max-width: 1060px) 400px, 440px" fetchpriority="high" />
-  <link rel="stylesheet" href="styles.css?v=65" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&display=swap" />
+  <link rel="stylesheet" href="styles.css?v=82" />
+  <script src="dots.js?v=82" defer></script>
+  <script src="script.js?v=82" defer></script>
+
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ProfilePage",
+ "@id": "https://kumar-shridhar.github.io/#profile",
+ "url": "https://kumar-shridhar.github.io/",
+ "name": "Shridhar, Research Scientist",
+ "dateModified": "2026-12-26",
+ "inLanguage": "en",
+ "mainEntity": {
+  "@type": "Person",
+  "@id": "https://kumar-shridhar.github.io/#person",
+  "name": "Shridhar",
+  "alternateName": [
+   "Kumar Shridhar",
+   "Shridhar Kumar"
+  ],
+  "jobTitle": "Research Scientist",
+  "description": "Research Scientist at Datadog working on LLM post-training, asynchronous reinforcement learning and long-horizon agents. Core contributor to Scout 1.0, Datadog’s model for SRE investigations. Contributed to pre-training Apertus 8B and 70B through the Swiss AI Initiative. PhD from ETH Zurich on planning, reasoning, distillation and refinement in language models, with research at Meta FAIR, Microsoft Research and Ema AI.",
+  "worksFor": {
+   "@type": "Organization",
+   "name": "Datadog",
+   "url": "https://www.datadoghq.com/"
+  },
+  "homeLocation": {
+   "@type": "City",
+   "name": "New York City"
+  },
+  "alumniOf": [
+   {
+    "@type": "CollegeOrUniversity",
+    "name": "ETH Zurich",
+    "url": "https://ethz.ch/"
+   },
+   {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Kaiserslautern"
+   }
+  ],
+  "email": "mailto:shridhar.stark@gmail.com",
+  "image": "https://kumar-shridhar.github.io/images/shridhar.jpg",
+  "knowsAbout": [
+   "Large Language Models",
+   "Foundation Models",
+   "Pre-training",
+   "Post-training",
+   "Reinforcement Learning",
+   "Asynchronous Reinforcement Learning",
+   "Long-horizon Agents",
+   "Knowledge Distillation",
+   "Model Routing",
+   "Verifiers",
+   "Calibration",
+   "Evaluation",
+   "AI Infrastructure"
+  ],
+  "url": "https://kumar-shridhar.github.io/",
+  "sameAs": [
+   "https://x.com/JupyterAI",
+   "https://github.com/kumar-shridhar",
+   "https://www.linkedin.com/in/kumar-shridhar",
+   "https://scholar.google.com/citations?user=rR2qicwAAAAJ&hl=en"
+  ],
+  "subjectOf": [
+   {
+    "@type": "ScholarlyArticle",
+    "name": "Scout 1.0: Post-Training a Model for SRE Investigations",
+    "url": "https://www.datadoghq.com/blog/ai/introducing-scout-sre-specialized-model-bits-ai/",
+    "datePublished": "2026",
+    "isPartOf": {
+     "@type": "CreativeWork",
+     "name": "Datadog"
+    }
+   },
+   {
+    "@type": "ScholarlyArticle",
+    "name": "Apertus: Democratizing Open and Compliant LLMs for Global Language Environments",
+    "url": "https://aclanthology.org/2026.acl-long.2172/",
+    "datePublished": "2026",
+    "isPartOf": {
+     "@type": "CreativeWork",
+     "name": "ACL"
+    }
+   },
+   {
+    "@type": "ScholarlyArticle",
+    "name": "A benchmark of expert-level academic questions to assess AI capabilities",
+    "url": "https://www.nature.com/articles/s41586-025-09962-4",
+    "datePublished": "2026",
+    "isPartOf": {
+     "@type": "CreativeWork",
+     "name": "Nature"
+    }
+   },
+   {
+    "@type": "ScholarlyArticle",
+    "name": "SIKeD: Self-guided Iterative Knowledge Distillation for Mathematical Reasoning",
+    "url": "https://aclanthology.org/2025.findings-acl.513/",
+    "datePublished": "2025",
+    "isPartOf": {
+     "@type": "CreativeWork",
+     "name": "Findings of ACL"
+    }
+   },
+   {
+    "@type": "ScholarlyArticle",
+    "name": "Select-then-Route: Taxonomy guided Routing for LLMs",
+    "url": "https://aclanthology.org/2025.emnlp-industry.28/",
+    "datePublished": "2025",
+    "isPartOf": {
+     "@type": "CreativeWork",
+     "name": "EMNLP Industry"
+    }
+   },
+   {
+    "@type": "ScholarlyArticle",
+    "name": "Calibrating Large Language Models with Sample Consistency",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/34120",
+    "datePublished": "2025",
+    "isPartOf": {
+     "@type": "CreativeWork",
+     "name": "AAAI"
+    }
+   },
+   {
+    "@type": "ScholarlyArticle",
+    "name": "First-Step Advantage: Importance of Starting Right in Multi-Step Math Reasoning",
+    "url": "https://aclanthology.org/2025.findings-acl.42/",
+    "datePublished": "2025",
+    "isPartOf": {
+     "@type": "CreativeWork",
+     "name": "Findings of ACL"
+    }
+   },
+   {
+    "@type": "ScholarlyArticle",
+    "name": "BigCodeArena: Unveiling More Reliable Human Preferences in Code Generation via Execution",
+    "url": "https://arxiv.org/abs/2510.08697",
+    "datePublished": "2025",
+    "isPartOf": {
+     "@type": "CreativeWork",
+     "name": "arXiv"
+    }
+   },
+   {
+    "@type": "ScholarlyArticle",
+    "name": "The ART of LLM Refinement: Ask, Refine, and Trust",
+    "url": "https://aclanthology.org/2024.naacl-long.327/",
+    "datePublished": "2024",
+    "isPartOf": {
+     "@type": "CreativeWork",
+     "name": "NAACL"
+    }
+   },
+   {
+    "@type": "ScholarlyArticle",
+    "name": "Distilling LLMs’ Decomposition Abilities into Compact Language Models",
+    "url": "https://arxiv.org/abs/2402.01812",
+    "datePublished": "2024",
+    "isPartOf": {
+     "@type": "CreativeWork",
+     "name": "ICML Workshops"
+    }
+   },
+   {
+    "@type": "ScholarlyArticle",
+    "name": "SMART: Self-learning Meta-strategy Agent for Reasoning Tasks",
+    "url": "https://arxiv.org/abs/2410.16128",
+    "datePublished": "2024",
+    "isPartOf": {
+     "@type": "CreativeWork",
+     "name": "arXiv"
+    }
+   },
+   {
+    "@type": "ScholarlyArticle",
+    "name": "Distilling Reasoning Capabilities into Smaller Language Models",
+    "url": "https://aclanthology.org/2023.findings-acl.441/",
+    "datePublished": "2023",
+    "isPartOf": {
+     "@type": "CreativeWork",
+     "name": "Findings of ACL"
+    }
+   },
+   {
+    "@type": "ScholarlyArticle",
+    "name": "SCREWS: A Modular Framework for Reasoning with Revisions",
+    "url": "https://arxiv.org/abs/2309.13075",
+    "datePublished": "2023",
+    "isPartOf": {
+     "@type": "CreativeWork",
+     "name": "arXiv"
+    }
+   },
+   {
+    "@type": "ScholarlyArticle",
+    "name": "Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models",
+    "url": "https://arxiv.org/abs/2206.04615",
+    "datePublished": "2023",
+    "isPartOf": {
+     "@type": "CreativeWork",
+     "name": "TMLR"
+    }
+   },
+   {
+    "@type": "ScholarlyArticle",
+    "name": "Automatic Generation of Socratic Subquestions for Teaching Math Word Problems",
+    "url": "https://aclanthology.org/2022.emnlp-main.277/",
+    "datePublished": "2022",
+    "isPartOf": {
+     "@type": "CreativeWork",
+     "name": "EMNLP"
+    }
+   },
+   {
+    "@type": "ScholarlyArticle",
+    "name": "Learning to Drop Out: An Adversarial Approach to Training Sequence VAEs",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/3ed57b293db0aab7cc30c44f45262348-Abstract-Conference.html",
+    "datePublished": "2022",
+    "isPartOf": {
+     "@type": "CreativeWork",
+     "name": "NeurIPS"
+    }
+   }
+  ]
+ }
+}
+  </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#experience">Skip the story, read the short version</a>
 
-  <header class="site-header">
-    <div class="site-header__inner">
-      <a class="brand" href="#hero" aria-label="Shridhar home">
-        <span class="brand__mark" aria-hidden="true">S</span>
-        <span class="brand__text">Shridhar</span>
-      </a>
-
-      <nav class="nav" aria-label="Primary navigation">
-        <a href="#story">Story</a>
-        <a href="#publications">Publications</a>
-        <a href="#connect">Contact</a>
+  <div class="story">
+    <header class="bar">
+      <a class="bar__name" href="#hero">Shridhar</a>
+      <nav aria-label="Shortcuts">
+        <a href="#experience">Short version</a>
+        <a href="#publications">Papers</a>
+        <a href="mailto:shridhar.stark@gmail.com">Email</a>
       </nav>
+    </header>
 
-      <div class="header-actions">
-        <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle theme" aria-pressed="false" title="Toggle theme" data-enhanced hidden>
-          <span class="theme-icon theme-icon--sun" aria-hidden="true"></span>
-          <span class="theme-icon theme-icon--moon" aria-hidden="true"></span>
-        </button>
-        <a class="header-cta" href="mailto:shridhar.stark@gmail.com" data-inquiry-open>Contact</a>
-        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav" data-enhanced hidden>
-          <span></span><span></span><span></span>
-        </button>
-      </div>
+    <div class="stage"><div class="stage__frame">
+      <canvas aria-hidden="true"></canvas>
+      <img class="stage__photo" data-src="images/shridhar.jpg" width="1446" height="1157" alt="Shridhar on the viewing platform at Glacier 3000, arms crossed and smiling, in a beanie, sunglasses and a white and black ski jacket, with snowy peaks behind." hidden />
+    </div></div>
+
+    <main class="chapters" id="main">
+        <section class="chapter chapter--first" id="hero" aria-labelledby="hero-title">
+          <div class="pin"><div class="words">
+            <h1 id="hero-title">Hi, I<span class="ap">’</span>m Shridhar. I&nbsp;teach machines<span class="wait" aria-hidden="true"><i></i><i></i><i></i></span></h1>
+            <p>I’m a research scientist at Datadog in New York. I work on post-training, reinforcement learning, and agents that have to see long jobs through.</p>
+            <p>In the past, I have worked on pre-training LLMs, distilling reasoning in smaller models and training time series foundation models and decision models.</p>
+            <p class="dots-only"><button class="do" type="button" id="photo-button" aria-pressed="false">See the photo</button></p>
+            <p class="links">In a hurry? Here’s the <a href="#experience">short version</a>, my <a href="https://drive.google.com/file/d/1merRZUqp33BpM1I7ZM1DzFn-1TI5zs6u/view?usp=sharing" target="_blank" rel="noreferrer">CV</a> and my <a href="#publications">papers</a>. I’m also on <a href="https://scholar.google.com/citations?user=rR2qicwAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar</a>, <a href="https://github.com/kumar-shridhar" target="_blank" rel="noreferrer">GitHub</a>, <a href="https://www.linkedin.com/in/kumar-shridhar" target="_blank" rel="noreferrer">LinkedIn</a> and <a href="https://x.com/JupyterAI" target="_blank" rel="noreferrer">X</a>.</p>
+          </div></div>
+        </section>
+
+        <section class="chapter" id="talk" aria-labelledby="talk-title"><span class="anchor" id="story"></span>
+          <div class="pin"><div class="words">
+            <p class="sofar"><a href="#hero">I teach machines</a></p>
+            <h2 id="talk-title"><span class="vh">I teach machines </span>to talk,</h2>
+            <p class="vh pic">Picture, in dots: a row of colorful houses on the Nyhavn canal in Copenhagen with a wooden boat in front, and a speech bubble above the roofs.</p>
+            <p><b>Copenhagen, 2018.</b> My first pupils were chatbots. I was the founding machine learning engineer at BotSupply, four years before ChatGPT, and led the machine learning behind every customer’s bot.</p>
+            <div class="try" hidden>
+              <div class="dos"><button class="do" type="button" data-do="hello">Say hello</button><button class="do" type="button" data-do="bye" hidden>Say goodbye</button><button class="do" type="button" data-do="again" hidden>Start again</button></div>
+              <p class="says" role="status">It’s typing.</p>
+            </div>
+          </div></div>
+        </section>
+        <section class="chapter" id="plan" aria-labelledby="plan-title">
+          <div class="pin"><div class="words">
+            <p class="sofar"><a href="#hero">I teach machines</a> <a href="#talk">to talk,</a></p>
+            <h2 id="plan-title"><span class="vh">I teach machines </span>to plan,</h2>
+            <p class="vh pic">Picture, in dots: a white duck on the shore of Lake Zurich with sixteen eggs in the grass. The eggs change as the problem is solved.</p>
+            <p><b>Zurich, 2022.</b> Janet’s ducks lay 16 eggs a day. She eats three, bakes with four and sells the rest for $2 each. How much does she make in a day?</p>
+            <p>You’re the teacher, so you can’t just say it. What should the machine work out first?</p>
+            <div class="try" hidden>
+              <div class="dos"><button class="do" type="button" data-do="animal">Is a duck an animal?</button><button class="do" type="button" data-do="each">How many eggs does each duck lay?</button><button class="do" type="button" data-do="sell">How many eggs does she sell?</button><button class="do" type="button" data-do="make" hidden>So how much does she make?</button><button class="do" type="button" data-do="again" hidden>Start again</button></div>
+              <p class="says" role="status">16 eggs. What now?</p>
+            </div>
+            <noscript><p>First, how many eggs she sells: sixteen less three less four is nine. Then nine at $2 each is $18.</p></noscript>
+            <p>Those questions are from figure 1 of <a href="#paper-socratic-subquestions">our paper</a>. For my PhD at ETH Zurich I taught language models to plan like that, one question at a time. Later we trained <a href="#paper-distilling-reasoning-capabilities">two small models</a>, one to plan and one to solve, and in some tests the pair beat a model ten times the size.</p>
+          </div></div>
+        </section>
+        <section class="chapter" id="reason" aria-labelledby="reason-title">
+          <div class="pin"><div class="words">
+            <p class="sofar"><a href="#hero">I teach machines</a> <a href="#talk">to talk,</a> <a href="#plan">to plan,</a></p>
+            <h2 id="reason-title"><span class="vh">I teach machines </span>to reason,</h2>
+            <p class="vh pic">Picture, in dots: the Matterhorn at sunrise with a trail of red footsteps that leaves a meadow and gets stuck on the wrong face. Once the first step is fixed, the trail reaches the summit.</p>
+            <p><b>Still Switzerland.</b> That’s the Matterhorn, which is also the small tooth over my shoulder in the photo at the top. The footsteps are a small language model reasoning its way up. It knows the mountain, but it set off the wrong way and every step followed the last.</p>
+            <div class="try" hidden>
+              <div class="dos"><button class="do" type="button" data-do="third">Fix the third step</button><button class="do" type="button" data-do="first">Fix the first step</button><button class="do" type="button" data-do="again" hidden>Start again</button></div>
+              <p class="says" role="status">Nearly there, I think.</p>
+            </div>
+            <p>We <a href="#paper-first-step-advantage">tried this</a> with school math. Correcting only the first step took a 7B model from 40% to 49%. Correcting only the third made it worse than leaving it alone.</p>
+            <p>So we taught small models to ask themselves how to start, and to <a href="#paper-smart-meta-strategy-agent">pick a method</a> before using one. <a href="#paper-siked-iterative-knowledge-distillation">SIKeD</a> makes sure they have more than one to pick from.</p>
+          </div></div>
+        </section>
+        <section class="chapter" id="refine" aria-labelledby="refine-title">
+          <div class="pin"><div class="words">
+            <p class="sofar"><a href="#hero">I teach machines</a> <a href="#talk">to talk,</a> <a href="#plan">to plan,</a> <a href="#reason">to reason,</a></p>
+            <h2 id="refine-title"><span class="vh">I teach machines </span>to refine,</h2>
+            <p class="vh pic">Picture, in dots: Seattle at sunset with Mount Rainier behind it. In the middle stands the Space Needle, which turns into the Eiffel Tower and then a giraffe when the machine is asked if it is sure.</p>
+            <p><b>Seattle, 2023.</b> What’s the tall thing in the picture?</p>
+            <div class="try" hidden>
+              <p class="says" role="status">That’s the Space Needle.</p>
+              <div class="dos"><button class="do" type="button" data-do="sure">Are you sure?</button><button class="do" type="button" data-do="back" hidden>Go back to your first answer</button></div>
+            </div>
+            <p>Ask a language model to refine its answer and it will often talk itself out of a right one. I spent a year in Seattle on that.</p>
+            <p>At Microsoft Research we built <a href="#paper-screws-reasoning-revisions">SCREWS</a>, which can try again and still go back to what it said first. At Meta FAIR we built <a href="#paper-ask-refine-trust">ART</a>, in which a much smaller model decides when to refine and which answer to trust.</p>
+            <p>There’s a simpler test, too. <a href="#paper-sample-consistency-calibration">Ask the same thing several times</a> and see whether the answer holds.</p>
+          </div></div>
+        </section>
+        <section class="chapter" id="route" aria-labelledby="route-title">
+          <div class="pin"><div class="words">
+            <p class="sofar"><a href="#hero">I teach machines</a> <a href="#talk">to talk,</a> <a href="#plan">to plan,</a> <a href="#reason">to reason,</a> <a href="#refine">to refine,</a></p>
+            <h2 id="route-title"><span class="vh">I teach machines </span>to route,</h2>
+            <p class="vh pic">Picture, in dots: three raised hands, one small, one medium and one large, in yellow, red and blue sleeves.</p>
+            <p><b>Mountain View, 2024.</b> Three pupils know the answer. Large is the smartest and by far the most expensive. Who gets the question?</p>
+            <div class="try" hidden>
+              <div class="dos"><button class="do" type="button" data-do="small">What’s 7 × 8?</button><button class="do" type="button" data-do="medium">Can you make this email politer?</button><button class="do" type="button" data-do="large">Why did my training run blow up?</button></div>
+              <p class="says" role="status">All three hands are up.</p>
+            </div>
+            <p>At Ema AI we built <a href="#paper-select-then-route">a router</a> that does this for language models. It starts with the cheapest one that might do and moves up only when the answers look shaky. It got 94.3% right where the best single model got 91.7%, for a quarter of the cost.</p>
+          </div></div>
+        </section>
+        <section class="chapter chapter--long" id="understand" aria-labelledby="understand-title">
+          <div class="pin"><div class="words">
+            <p class="sofar"><a href="#hero">I teach machines</a> <a href="#talk">to talk,</a> <a href="#plan">to plan,</a> <a href="#reason">to reason,</a> <a href="#refine">to refine,</a> <a href="#route">to route,</a></p>
+            <h2 id="understand-title"><span class="vh">I teach machines </span>to understand,</h2>
+            <p class="vh pic">Picture, in dots: an eye chart on a yellow wall. Its twenty-one letters come from many different scripts, and the biggest is from Hindi. A red ring marks one letter at a time.</p>
+            <p><b>Switzerland, 2025.</b> With the Swiss AI Initiative we <span class="nb">pre-trained</span> a 70B language model from scratch. It’s called <a href="#paper-apertus-open-multilingual-llms">Apertus</a>, and it has read around 1,800 languages. How far down the chart can you get?</p>
+            <div class="try" hidden>
+              <p class="says" role="status">अ is a, the first letter in Hindi.</p>
+              <div class="dos"><button class="do" type="button" data-do="next">Next letter</button></div>
+            </div>
+            <p>Most language models do most of their reading in English. About 40% of what Apertus read was in other languages. The name is Latin for open, and the weights, the training code and the recipe for the data are all public. It took 15 trillion tokens and a lot of people, and I was one of them.</p>
+            <p>I’ve helped set a few exams as well: <a href="#paper-humanitys-last-exam">Humanity’s Last Exam</a>, <a href="#paper-big-bench">BIG-bench</a> and <a href="#paper-bigcodearena">BigCodeArena</a>.</p>
+          </div></div>
+        </section>
+        <section class="chapter chapter--last" id="finish" aria-labelledby="finish-title">
+          <div class="pin"><div class="words">
+            <p class="sofar"><a href="#hero">I teach machines</a> <a href="#talk">to talk,</a> <a href="#plan">to plan,</a> <a href="#reason">to reason,</a> <a href="#refine">to refine,</a> <a href="#route">to route,</a> <a href="#understand">to understand,</a></p>
+            <h2 id="finish-title"><span class="vh">I teach machines </span>and now, to finish what they start.</h2>
+            <p class="vh pic">Picture, in dots: midtown Manhattan at dusk from across the East River, with a small ferry crossing slowly towards the right.</p>
+            <p><b>New York, now.</b> That ferry has one job: get across. It scores a point when it docks and nothing before.</p>
+            <div class="try" hidden><p class="says" role="status">Score so far: 0</p></div>
+            <p>At Datadog I post-train language models and agents for jobs like that one. A pre-trained model has read a great deal and never held a job. Post-training is where it learns to use tools, take many steps and see the work through.</p>
+            <p>I work on simulations for agents to practice in, rewards that can tell a good result from one that only looks good, and asynchronous reinforcement learning, which keeps training while the long jobs are still running.</p>
+            <p>We post-trained <a href="https://www.datadoghq.com/blog/ai/introducing-scout-sre-specialized-model-bits-ai/" target="_blank" rel="noreferrer">Scout</a> this way, and I was a core contributor. It finds out why a system broke, and in our tests it matches GPT-6.1 Sol and Claude Opus 5.5 at 3 to 8 times lower cost.</p>
+          </div></div>
+        </section>
+
+        <section class="chapter chapter--box" id="box" aria-labelledby="box-title">
+          <div class="pin"><div class="words">
+            <h2 id="box-title">Same dots.</h2>
+            <p class="vh pic">Picture, in dots: all the dots sorted by color into seven wavy layers, from yellow at the top to dark blue at the bottom, each as deep as its share.</p>
+            <p>All <span data-count>57,223</span> are still here, put away by color. Not one was added between the first picture and the last. They only moved.</p>
+            <p>Post-training is a bit like that. The number of parameters never changes, and you keep nudging them until the right picture comes out.</p>
+            <ul class="tins" aria-label="Dots by color"><li class="sky"><b data-pigment="4">16,555</b> sky blue</li><li class="yellow"><b data-pigment="0">11,584</b> yellow</li><li class="cobalt"><b data-pigment="5">9,686</b> cobalt</li><li class="ink"><b data-pigment="6">8,310</b> ink</li><li class="pink"><b data-pigment="3">6,159</b> pink</li><li class="orange"><b data-pigment="1">3,047</b> orange</li><li class="red"><b data-pigment="2">1,882</b> red</li></ul>
+            <p id="connect">If you have a long job for a machine, or a question for me, write to <a href="mailto:shridhar.stark@gmail.com">shridhar.stark@gmail.com</a>.</p>
+            <p class="dots-only"><a class="do" href="#hero">Paint me again</a></p>
+          </div></div>
+        </section>
+    </main>
+  </div>
+
+  <section class="plain" id="experience" aria-labelledby="short-title">
+    <div class="plain__head">
+      <h2 id="short-title">The short version</h2>
+      <img src="images/shridhar.jpg" width="1446" height="1157" loading="lazy" alt="Shridhar at Glacier 3000 in Switzerland, smiling, in a beanie, sunglasses and a white and black ski jacket." />
     </div>
-
-    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden>
-      <a href="#story">Story</a>
-      <a href="#publications">Publications</a>
-      <a href="#connect">Contact</a>
-    </nav>
-  </header>
-
-  <main id="main">
-    <section class="hero academic-hero" id="hero" data-reveal>
-      <div class="hero__copy">
-        <p class="eyebrow eyebrow--live"><span></span> Research Scientist - Datadog - New York</p>
-        <h1 class="hero__title">Shridhar</h1>
-        <p class="hero__mantra">Models that reason, learn, and scale.</p>
-        <p class="hero__lede">
-          I work on <strong>LLM post-training, asynchronous reinforcement learning, and long-horizon agents</strong>
-          at Datadog.
-        </p>
-        <p class="hero__lede">
-          My experience spans <strong>pre-training LLMs to building agentic systems</strong>. I contributed to
-          pre-training <strong>Apertus</strong>, the Swiss AI Initiative’s open foundation models. During my
-          <strong>PhD at ETH Zurich</strong>, I worked on agentic pipelines spanning planning, reasoning,
-          distillation, and refinement.
-          Previously, I worked at <strong>Meta FAIR, Microsoft Research, and Ema AI</strong>.
-        </p>
-        <div class="hero__actions">
-          <a class="button button--primary" href="https://drive.google.com/file/d/1merRZUqp33BpM1I7ZM1DzFn-1TI5zs6u/view?usp=sharing" target="_blank" rel="noreferrer">View CV</a>
-          <a class="button button--secondary" href="#publications">Selected publications</a>
-          <a class="button button--glass" href="mailto:shridhar.stark@gmail.com" data-inquiry-open>Contact Shridhar</a>
-        </div>
-        <ul class="hero-links" role="list" aria-label="Profiles">
-          <li>
-            <a href="https://scholar.google.com/citations?user=rR2qicwAAAAJ&hl=en" target="_blank" rel="noreferrer">
-              <span class="hero-link__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" role="img" focusable="false">
-                  <path d="M12 3 2.8 9.2 12 15.4l9.2-6.2L12 3Z" />
-                  <path d="M6.6 12.3v4.1c0 1.2 2.4 3.1 5.4 3.1s5.4-1.9 5.4-3.1v-4.1L12 16l-5.4-3.7Z" />
-                </svg>
-              </span>
-              <span>Scholar</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://github.com/kumar-shridhar" target="_blank" rel="noreferrer">
-              <span class="hero-link__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" role="img" focusable="false">
-                  <path d="M12 2.4a9.7 9.7 0 0 0-3.1 18.9c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 0 1.6 1.1 1.6 1.1.9 1.5 2.4 1 2.9.8.1-.7.4-1 .7-1.2-2.2-.3-4.6-1.1-4.6-4.8 0-1.1.4-1.9 1-2.6-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.7 1a9.3 9.3 0 0 1 4.9 0c1.9-1.3 2.7-1 2.7-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.5 1 2.6 0 3.7-2.3 4.5-4.6 4.8.4.3.8 1 .8 2v2.3c0 .3.2.6.7.5A9.7 9.7 0 0 0 12 2.4Z" />
-                </svg>
-              </span>
-              <span>GitHub</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.linkedin.com/in/kumar-shridhar" target="_blank" rel="noreferrer">
-              <span class="hero-link__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" role="img" focusable="false">
-                  <path d="M5.2 8.7h3.1v10.1H5.2V8.7Zm1.6-4.9a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6Zm3.5 4.9h3v1.4h.1c.4-.8 1.5-1.7 3-1.7 3.2 0 3.8 2.1 3.8 4.9v5.5H17v-4.9c0-1.2 0-2.7-1.6-2.7s-1.9 1.3-1.9 2.6v5h-3.2V8.7Z" />
-                </svg>
-              </span>
-              <span>LinkedIn</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://twitter.com/JupyterAI" target="_blank" rel="noreferrer">
-              <span class="hero-link__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" role="img" focusable="false">
-                  <path d="M14.1 10.4 21.1 3h-2.9l-5.4 5.8L8.4 3H2.9l7.3 9.6L2.7 21h2.9l5.9-6.4 4.8 6.4h5.5l-7.7-10.6Zm-2 2.1-1.3-1.8-4-5.4H7l4.9 6.6 1.3 1.8 4.5 6h.2l-5.8-7.2Z" />
-                </svg>
-              </span>
-              <span>Twitter</span>
-            </a>
-          </li>
-        </ul>
-        <div class="profile-credentials hero-credentials" aria-label="Research credentials">
-          <span>ETH Zurich PhD</span>
-          <span>Meta FAIR</span>
-          <span>Microsoft Research</span>
-          <span>Ema AI</span>
-          <span>Swiss AI Initiative</span>
-        </div>
-      </div>
-
-      <div class="hero__visual" aria-label="Portrait">
-        <figure class="portrait academic-portrait">
-          <picture>
-            <source type="image/webp" srcset="images/main_pic-640.webp 640w, images/main_pic-960.webp 960w, images/main_pic-1320.webp 1320w" sizes="(max-width: 1060px) 400px, 440px" />
-            <img src="images/main_pic.jpg?v=2" width="2451" height="2451" fetchpriority="high" alt="Shridhar standing on a snowy mountain range at Glacier 3000, Switzerland." />
-          </picture>
-          <figcaption>Glacier 3000 - Switzerland</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="impact-strip" aria-label="Selected impact">
-      <article>
-        <span>Foundation-model training</span>
-        <strong>Apertus 8B &amp; 70B</strong>
-        <p>Contributed to pre-training the open multilingual model family on 15 trillion tokens.</p>
-        <a href="#paper-apertus-open-multilingual-llms">Apertus / ACL 2026</a>
-      </article>
-      <article>
-        <span>Model systems</span>
-        <strong>4x lower inference cost</strong>
-        <p>Select-then-Route reports 94.3% accuracy versus 91.7% for the best single model across six benchmarks.</p>
-        <a href="#paper-select-then-route">Select-then-Route / EMNLP 2025</a>
-      </article>
-      <article>
-        <span>LLM evaluation</span>
-        <strong>Evaluating LLMs</strong>
-        <p>Contributed to collaborative benchmarks spanning expert-level knowledge, diverse language-model capabilities, and execution-based code evaluation.</p>
-        <div class="impact-strip__links">
-          <a href="#paper-humanitys-last-exam">Humanity’s Last Exam</a>
-          <a href="#paper-big-bench">BIG-bench</a>
-          <a href="#paper-bigcodearena">BigCodeArena</a>
-        </div>
-      </article>
-    </section>
-
-    <section class="section story-section" id="story" data-reveal>
-      <article class="story-article" aria-labelledby="storyTitle">
-        <div class="story-kicker">
-          <p class="eyebrow">Research Story</p>
-        </div>
-
-        <div class="story-layout">
-          <div class="story-main">
-            <h2 id="storyTitle">From model reasoning to agent training.</h2>
-            <p class="story-lede">
-              My research connects three questions: how do models solve complex problems, how can they learn
-              from feedback, and how do we train and evaluate them at scale?
-            </p>
-            <p>
-              During my PhD at <strong>ETH Zurich (2021-2025)</strong>, I studied how language models break down
-              problems, learn reasoning from stronger teachers, and judge their own answers. That work led to
-              <a href="#paper-socratic-subquestions">Socratic Subquestions</a>,
-              <a href="#paper-distilling-reasoning-capabilities">reasoning distillation</a>, and
-              <a href="#paper-siked-iterative-knowledge-distillation">SIKeD</a>, which combines teacher demonstrations
-              with a student's own on-policy generations.
-            </p>
-            <p>
-              At <strong>Microsoft Research</strong>, <a href="#paper-screws-reasoning-revisions">SCREWS</a>
-              explored how to generate, revise, and select answers. At <strong>Meta FAIR</strong>,
-              <a href="#paper-ask-refine-trust">ART</a> studied when to trust a revision and when to keep the
-              original answer. Later, at <strong>Ema AI</strong>,
-              <a href="#paper-select-then-route">Select-then-Route</a> addressed a related systems question:
-              which model should handle each query to balance accuracy, latency, and inference cost?
-            </p>
-            <p>
-              As part of the <strong>Swiss AI Initiative</strong>, I contributed to pre-training
-              <a href="#paper-apertus-open-multilingual-llms">Apertus</a>, an open 8B and 70B multilingual
-              model family. This added large-scale foundation-model training to my experience in reasoning
-              and post-training.
-            </p>
-            <p>
-              Today at <strong>Datadog</strong>, I work on asynchronous reinforcement learning for
-              long-horizon agents. This brings together the environments agents act in, the rewards and
-              verifiers that assess their behavior, and the training systems that use that feedback to
-              improve the model.
-            </p>
-
-            <div class="story-summary">
-              <h3>Turning research ideas into trained models.</h3>
-              <p>I design learning methods, implement training experiments, and evaluate what changes in model
-                behavior. Working with researchers and engineers, I use those results to improve the next run,
-                whether that means changing the training data, the reward signal, or the evaluation setup.</p>
-            </div>
-          </div>
-
-          <aside class="story-sidebar" aria-label="Condensed research profile">
-            <div class="story-fact">
-              <span>Research focus</span>
-              <strong>Post-training &amp; RL</strong>
-              <p>Asynchronous reinforcement learning, verifiers, and long-horizon agents.</p>
-            </div>
-            <div class="story-fact">
-              <span>Working range</span>
-              <strong>Pre-training to evaluation</strong>
-              <p>Open foundation models, reasoning distillation, calibration, and model routing.</p>
-            </div>
-            <div class="story-fact">
-              <span>Collaboration</span>
-              <strong>Across teams</strong>
-              <p>Academic research, industry labs, and the collaborative engineering of open model releases.</p>
-            </div>
-          </aside>
-        </div>
-
-        <ol class="story-timeline" role="list" aria-label="Experience narrative">
-          <li><span>2026-present</span><h3>Datadog</h3><p>Research Scientist. Asynchronous RL, post-training, and long-horizon agents.</p></li>
-          <li><span>2025</span><h3>Ema AI</h3><p>Model-routing research across accuracy, latency, and inference cost.</p></li>
-          <li><span>2021-2025</span><h3>ETH Zurich</h3><p>PhD research in reasoning, distillation, refinement, and evaluation.</p></li>
-          <li><span>Research internship</span><h3>Meta FAIR</h3><p>Selective refinement and trust with ART.</p></li>
-          <li><span>Research internship</span><h3>Microsoft Research</h3><p>Reasoning with revisions and selection with SCREWS.</p></li>
-          <li><span>Open-model collaboration</span><h3>Swiss AI Initiative</h3><p>Apertus 8B and 70B, released in 2025; technical report published at ACL 2026.</p></li>
-        </ol>
-      </article>
-    </section>
-
-    <section class="section publications" id="publications" data-reveal>
-      <div class="section-head publications__head">
-        <div>
-          <p class="eyebrow">Selected Publications</p>
-          <h2>The work behind the ideas.</h2>
-          <p class="publication-note">Published as <strong>Kumar Shridhar</strong>. Selected papers and collaborations;
-            <a href="https://scholar.google.com/citations?user=rR2qicwAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">full record on Google Scholar</a>.</p>
-          <p class="publication-legend"><span aria-hidden="true">*</span> Equal contribution</p>
-        </div>
-        <p class="paper-count" role="status" aria-live="polite" aria-atomic="true"><strong id="pubCount">15</strong> works</p>
-      </div>
-
-      <div class="paper-tools" aria-label="Publication tools" data-enhanced hidden>
-        <label class="paper-search">
-          <span>Search</span>
-          <input id="paperSearch" type="search" placeholder="paper, venue, topic..." autocomplete="off" />
-        </label>
-        <div class="filter-row" aria-label="Topic filters">
-          <button class="filter-chip is-active" type="button" data-filter="all">All</button>
-          <button class="filter-chip" type="button" data-filter="pretraining">Pre-training</button>
-          <button class="filter-chip" type="button" data-filter="posttraining">Post-training</button>
-          <button class="filter-chip" type="button" data-filter="rl">RL</button>
-          <button class="filter-chip" type="button" data-filter="evaluation">Evaluation</button>
-          <button class="filter-chip" type="button" data-filter="infra">Infra</button>
-        </div>
-      </div>
-
-      <ol class="paper-list" id="paperList" role="list">
-        <li class="paper" id="paper-apertus-open-multilingual-llms" data-topic="pretraining infra" data-year="2026" itemscope itemtype="https://schema.org/ScholarlyArticle" itemid="https://aclanthology.org/2026.acl-long.2172/">
-          <time class="paper__year" datetime="2026">2026</time>
-          <div>
-            <p class="paper__venue"><span class="venue-tag venue-tag--acl" itemprop="isPartOf" itemscope itemtype="https://schema.org/CreativeWork"><span itemprop="name">ACL</span></span><span class="paper__status">peer-reviewed</span></p>
-            <h3 itemprop="name">Apertus: Democratizing Open and Compliant LLMs for Global Language Environments</h3>
-            <p class="paper__authors">Alejandro Hernández-Cano et al. · includes <span itemprop="author" itemscope itemtype="https://schema.org/Person" itemid="https://kumar-shridhar.github.io/#person"><span itemprop="name"><strong>Kumar Shridhar</strong></span></span></p>
-            <p itemprop="description">Presents fully open 8B and 70B multilingual models pretrained on 15 trillion tokens, with reproducible artifacts and explicit attention to data compliance.</p>
-            <div class="paper__links">
-              <a itemprop="url" href="https://aclanthology.org/2026.acl-long.2172/" target="_blank" rel="noreferrer" aria-label="Read Apertus: Democratizing Open and Compliant LLMs for Global Language Environments">Paper</a>
-              <a href="https://aclanthology.org/2026.acl-long.2172.pdf" target="_blank" rel="noreferrer" aria-label="PDF: Apertus: Democratizing Open and Compliant LLMs for Global Language Environments">PDF</a>
-              <a href="https://huggingface.co/swiss-ai/Apertus-70B-2509" target="_blank" rel="noreferrer" aria-label="Model: Apertus: Democratizing Open and Compliant LLMs for Global Language Environments">Model</a>
-            </div>
-          </div>
-        </li>
-        <li class="paper" id="paper-humanitys-last-exam" data-topic="evaluation" data-search="Humanity's Last Exam HLE" data-year="2026" itemscope itemtype="https://schema.org/ScholarlyArticle" itemid="https://www.nature.com/articles/s41586-025-09962-4">
-          <time class="paper__year" datetime="2026">2026</time>
-          <div>
-            <p class="paper__venue"><span class="venue-tag venue-tag--nature" itemprop="isPartOf" itemscope itemtype="https://schema.org/CreativeWork"><span itemprop="name">Nature</span></span><span class="paper__status">peer-reviewed</span></p>
-            <h3 itemprop="name">A benchmark of expert-level academic questions to assess AI capabilities</h3>
-            <p class="paper__authors">Center for AI Safety, Scale AI, and the HLE Contributors Consortium · <span itemprop="contributor" itemscope itemtype="https://schema.org/Person" itemid="https://kumar-shridhar.github.io/#person"><span itemprop="name"><strong>Kumar Shridhar</strong></span></span> is a consortium contributor</p>
-            <p itemprop="description">Builds a 2,500-question expert-level multimodal benchmark spanning dozens of subjects to measure frontier capability and calibration.</p>
-            <div class="paper__links">
-              <a itemprop="url" href="https://www.nature.com/articles/s41586-025-09962-4" target="_blank" rel="noreferrer" aria-label="Read A benchmark of expert-level academic questions to assess AI capabilities">Paper</a>
-            </div>
-          </div>
-        </li>
-        <li class="paper" id="paper-siked-iterative-knowledge-distillation" data-topic="posttraining reasoning" data-year="2025" itemscope itemtype="https://schema.org/ScholarlyArticle" itemid="https://aclanthology.org/2025.findings-acl.513/">
-          <time class="paper__year" datetime="2025">2025</time>
-          <div>
-            <p class="paper__venue"><span class="venue-tag venue-tag--acl" itemprop="isPartOf" itemscope itemtype="https://schema.org/CreativeWork"><span itemprop="name">Findings of ACL</span></span><span class="paper__status">peer-reviewed</span></p>
-            <h3 itemprop="name">SIKeD: Self-guided Iterative Knowledge Distillation for Mathematical Reasoning</h3>
-            <p class="paper__authors"><span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Shivam Adarsh</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person" itemid="https://kumar-shridhar.github.io/#person"><span itemprop="name"><strong>Kumar Shridhar</strong></span><sup class="paper__equal" aria-label="Equal contribution" title="Equal contribution">*</sup></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Caglar Gulcehre</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Nicholas Monath</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Mrinmaya Sachan</span></span></p>
-            <p itemprop="description">Combines teacher data with a smaller model’s own on-policy generations so the student can learn multiple reasoning strategies and select among them task by task.</p>
-            <div class="paper__links">
-              <a itemprop="url" href="https://aclanthology.org/2025.findings-acl.513/" target="_blank" rel="noreferrer" aria-label="Read SIKeD: Self-guided Iterative Knowledge Distillation for Mathematical Reasoning">Paper</a>
-              <a href="https://aclanthology.org/2025.findings-acl.513.pdf" target="_blank" rel="noreferrer" aria-label="PDF: SIKeD: Self-guided Iterative Knowledge Distillation for Mathematical Reasoning">PDF</a>
-              <a href="https://github.com/kumar-shridhar/SIKeD" target="_blank" rel="noreferrer" aria-label="Code: SIKeD: Self-guided Iterative Knowledge Distillation for Mathematical Reasoning">Code</a>
-            </div>
-          </div>
-        </li>
-        <li class="paper" id="paper-select-then-route" data-topic="infra routing evaluation" data-year="2025" itemscope itemtype="https://schema.org/ScholarlyArticle" itemid="https://aclanthology.org/2025.emnlp-industry.28/">
-          <time class="paper__year" datetime="2025">2025</time>
-          <div>
-            <p class="paper__venue"><span class="venue-tag venue-tag--emnlp" itemprop="isPartOf" itemscope itemtype="https://schema.org/CreativeWork"><span itemprop="name">EMNLP Industry</span></span><span class="paper__status">peer-reviewed</span></p>
-            <h3 itemprop="name">Select-then-Route: Taxonomy guided Routing for LLMs</h3>
-            <p class="paper__authors"><span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Soham Shah</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person" itemid="https://kumar-shridhar.github.io/#person"><span itemprop="name"><strong>Kumar Shridhar</strong></span></span></p>
-            <p itemprop="description">Narrows candidate models with a learned taxonomy and then routes through a confidence-based cascade, improving accuracy while reducing inference cost across six benchmarks.</p>
-            <div class="paper__links">
-              <a itemprop="url" href="https://aclanthology.org/2025.emnlp-industry.28/" target="_blank" rel="noreferrer" aria-label="Read Select-then-Route: Taxonomy guided Routing for LLMs">Paper</a>
-              <a href="https://aclanthology.org/2025.emnlp-industry.28.pdf" target="_blank" rel="noreferrer" aria-label="PDF: Select-then-Route: Taxonomy guided Routing for LLMs">PDF</a>
-            </div>
-          </div>
-        </li>
-        <li class="paper" id="paper-sample-consistency-calibration" data-topic="evaluation reasoning" data-year="2025" itemscope itemtype="https://schema.org/ScholarlyArticle" itemid="https://ojs.aaai.org/index.php/AAAI/article/view/34120">
-          <time class="paper__year" datetime="2025">2025</time>
-          <div>
-            <p class="paper__venue"><span class="venue-tag venue-tag--aaai" itemprop="isPartOf" itemscope itemtype="https://schema.org/CreativeWork"><span itemprop="name">AAAI</span></span><span class="paper__status">peer-reviewed</span></p>
-            <h3 itemprop="name">Calibrating Large Language Models with Sample Consistency</h3>
-            <p class="paper__authors"><span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Qing Lyu</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person" itemid="https://kumar-shridhar.github.io/#person"><span itemprop="name"><strong>Kumar Shridhar</strong></span><sup class="paper__equal" aria-label="Equal contribution" title="Equal contribution">*</sup></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Chaitanya Malaviya</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Li Zhang</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Yanai Elazar</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Niket Tandon</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Marianna Apidianaki</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Mrinmaya Sachan</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Chris Callison-Burch</span></span></p>
-            <p itemprop="description">Derives confidence from consistency across sampled generations and evaluates calibration across eleven language models and nine reasoning datasets.</p>
-            <div class="paper__links">
-              <a itemprop="url" href="https://ojs.aaai.org/index.php/AAAI/article/view/34120" target="_blank" rel="noreferrer" aria-label="Read Calibrating Large Language Models with Sample Consistency">Paper</a>
-              <a href="https://ojs.aaai.org/index.php/AAAI/article/download/34120/36275" target="_blank" rel="noreferrer" aria-label="PDF: Calibrating Large Language Models with Sample Consistency">PDF</a>
-            </div>
-          </div>
-        </li>
-        <li class="paper" id="paper-first-step-advantage" data-topic="posttraining reasoning" data-year="2025" itemscope itemtype="https://schema.org/ScholarlyArticle" itemid="https://aclanthology.org/2025.findings-acl.42/">
-          <time class="paper__year" datetime="2025">2025</time>
-          <div>
-            <p class="paper__venue"><span class="venue-tag venue-tag--acl" itemprop="isPartOf" itemscope itemtype="https://schema.org/CreativeWork"><span itemprop="name">Findings of ACL</span></span><span class="paper__status">peer-reviewed</span></p>
-            <h3 itemprop="name">First-Step Advantage: Importance of Starting Right in Multi-Step Math Reasoning</h3>
-            <p class="paper__authors"><span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Kushal Jain</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Moritz Miller</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Niket Tandon</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person" itemid="https://kumar-shridhar.github.io/#person"><span itemprop="name"><strong>Kumar Shridhar</strong></span></span></p>
-            <p itemprop="description">Studies the leverage of the first reasoning step and trains smaller models to ask how a solution should begin before generating the full rationale.</p>
-            <div class="paper__links">
-              <a itemprop="url" href="https://aclanthology.org/2025.findings-acl.42/" target="_blank" rel="noreferrer" aria-label="Read First-Step Advantage: Importance of Starting Right in Multi-Step Math Reasoning">Paper</a>
-              <a href="https://aclanthology.org/2025.findings-acl.42.pdf" target="_blank" rel="noreferrer" aria-label="PDF: First-Step Advantage: Importance of Starting Right in Multi-Step Math Reasoning">PDF</a>
-            </div>
-          </div>
-        </li>
-        <li class="paper" id="paper-bigcodearena" data-topic="evaluation infra" data-year="2025" itemscope itemtype="https://schema.org/ScholarlyArticle" itemid="https://arxiv.org/abs/2510.08697">
-          <time class="paper__year" datetime="2025">2025</time>
-          <div>
-            <p class="paper__venue"><span class="venue-tag venue-tag--arxiv" itemprop="isPartOf" itemscope itemtype="https://schema.org/CreativeWork"><span itemprop="name">arXiv</span></span><span class="paper__status">preprint</span></p>
-            <h3 itemprop="name">BigCodeArena: Unveiling More Reliable Human Preferences in Code Generation via Execution</h3>
-            <p class="paper__authors">Terry Yue Zhuo et al. · includes <span itemprop="author" itemscope itemtype="https://schema.org/Person" itemid="https://kumar-shridhar.github.io/#person"><span itemprop="name"><strong>Kumar Shridhar</strong></span></span></p>
-            <p itemprop="description">Introduces an execution-backed human evaluation platform for code generation, grounded in more than 14,000 coding conversations and 4,700 multi-turn preferences.</p>
-            <div class="paper__links">
-              <a itemprop="url" href="https://arxiv.org/abs/2510.08697" target="_blank" rel="noreferrer" aria-label="Read BigCodeArena: Unveiling More Reliable Human Preferences in Code Generation via Execution">Preprint</a>
-              <a href="https://arxiv.org/pdf/2510.08697" target="_blank" rel="noreferrer" aria-label="PDF: BigCodeArena: Unveiling More Reliable Human Preferences in Code Generation via Execution">PDF</a>
-            </div>
-          </div>
-        </li>
-        <li class="paper" id="paper-ask-refine-trust" data-topic="posttraining evaluation reasoning" data-year="2024" itemscope itemtype="https://schema.org/ScholarlyArticle" itemid="https://aclanthology.org/2024.naacl-long.327/">
-          <time class="paper__year" datetime="2024">2024</time>
-          <div>
-            <p class="paper__venue"><span class="venue-tag venue-tag--naacl" itemprop="isPartOf" itemscope itemtype="https://schema.org/CreativeWork"><span itemprop="name">NAACL</span></span><span class="paper__status">peer-reviewed</span></p>
-            <h3 itemprop="name">The ART of LLM Refinement: Ask, Refine, and Trust</h3>
-            <p class="paper__authors"><span itemprop="author" itemscope itemtype="https://schema.org/Person" itemid="https://kumar-shridhar.github.io/#person"><span itemprop="name"><strong>Kumar Shridhar</strong></span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Koustuv Sinha</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Andrew Cohen</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Tianlu Wang</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Ping Yu</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Ramakanth Pasunuru</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Mrinmaya Sachan</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Jason Weston</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Asli Celikyilmaz</span></span></p>
-            <p itemprop="description">Learns when a language model should revise an answer and whether the revision should be trusted, separating refinement from the decision to accept it.</p>
-            <div class="paper__links">
-              <a itemprop="url" href="https://aclanthology.org/2024.naacl-long.327/" target="_blank" rel="noreferrer" aria-label="Read The ART of LLM Refinement: Ask, Refine, and Trust">Paper</a>
-              <a href="https://aclanthology.org/2024.naacl-long.327.pdf" target="_blank" rel="noreferrer" aria-label="PDF: The ART of LLM Refinement: Ask, Refine, and Trust">PDF</a>
-            </div>
-          </div>
-        </li>
-        <li class="paper" id="paper-decomposition-offline-rl" data-topic="rl posttraining reasoning" data-year="2024" itemscope itemtype="https://schema.org/ScholarlyArticle" itemid="https://arxiv.org/abs/2402.01812">
-          <time class="paper__year" datetime="2024">2024</time>
-          <div>
-            <p class="paper__venue"><span class="venue-tag venue-tag--icml" itemprop="isPartOf" itemscope itemtype="https://schema.org/CreativeWork"><span itemprop="name">ICML Workshops</span></span><span class="paper__status">workshop paper</span></p>
-            <h3 itemprop="name">Distilling LLMs’ Decomposition Abilities into Compact Language Models</h3>
-            <p class="paper__authors"><span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Denis Tarasov</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person" itemid="https://kumar-shridhar.github.io/#person"><span itemprop="name"><strong>Kumar Shridhar</strong></span></span></p>
-            <p itemprop="description">Uses offline reinforcement learning and larger-model feedback to teach compact language models how to decompose complex reasoning problems.</p>
-            <div class="paper__links">
-              <a itemprop="url" href="https://arxiv.org/abs/2402.01812" target="_blank" rel="noreferrer" aria-label="Read Distilling LLMs’ Decomposition Abilities into Compact Language Models">Paper</a>
-              <a href="https://arxiv.org/pdf/2402.01812" target="_blank" rel="noreferrer" aria-label="PDF: Distilling LLMs’ Decomposition Abilities into Compact Language Models">PDF</a>
-              <a href="https://github.com/DT6A/GSM8K-AI-SubQ" target="_blank" rel="noreferrer" aria-label="Code: Distilling LLMs’ Decomposition Abilities into Compact Language Models">Code</a>
-            </div>
-          </div>
-        </li>
-        <li class="paper" id="paper-smart-meta-strategy-agent" data-topic="rl reasoning" data-year="2024" itemscope itemtype="https://schema.org/ScholarlyArticle" itemid="https://arxiv.org/abs/2410.16128">
-          <time class="paper__year" datetime="2024">2024</time>
-          <div>
-            <p class="paper__venue"><span class="venue-tag venue-tag--arxiv" itemprop="isPartOf" itemscope itemtype="https://schema.org/CreativeWork"><span itemprop="name">arXiv</span></span><span class="paper__status">preprint</span></p>
-            <h3 itemprop="name">SMART: Self-learning Meta-strategy Agent for Reasoning Tasks</h3>
-            <p class="paper__authors"><span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Rongxing Liu</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person" itemid="https://kumar-shridhar.github.io/#person"><span itemprop="name"><strong>Kumar Shridhar</strong></span><sup class="paper__equal" aria-label="Equal contribution" title="Equal contribution">*</sup></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Manish Prajapat</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Patrick Xia</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Mrinmaya Sachan</span></span></p>
-            <p itemprop="description">Models reasoning-strategy selection as a Markov decision process and uses reinforcement learning so a model can internalize which strategy works for each task.</p>
-            <div class="paper__links">
-              <a itemprop="url" href="https://arxiv.org/abs/2410.16128" target="_blank" rel="noreferrer" aria-label="Read SMART: Self-learning Meta-strategy Agent for Reasoning Tasks">Preprint</a>
-              <a href="https://arxiv.org/pdf/2410.16128" target="_blank" rel="noreferrer" aria-label="PDF: SMART: Self-learning Meta-strategy Agent for Reasoning Tasks">PDF</a>
-              <a href="https://github.com/kumar-shridhar/SMART/" target="_blank" rel="noreferrer" aria-label="Code: SMART: Self-learning Meta-strategy Agent for Reasoning Tasks">Code</a>
-            </div>
-          </div>
-        </li>
-        <li class="paper" id="paper-distilling-reasoning-capabilities" data-topic="posttraining reasoning" data-year="2023" itemscope itemtype="https://schema.org/ScholarlyArticle" itemid="https://aclanthology.org/2023.findings-acl.441/">
-          <time class="paper__year" datetime="2023">2023</time>
-          <div>
-            <p class="paper__venue"><span class="venue-tag venue-tag--acl" itemprop="isPartOf" itemscope itemtype="https://schema.org/CreativeWork"><span itemprop="name">Findings of ACL</span></span><span class="paper__status">peer-reviewed</span></p>
-            <h3 itemprop="name">Distilling Reasoning Capabilities into Smaller Language Models</h3>
-            <p class="paper__authors"><span itemprop="author" itemscope itemtype="https://schema.org/Person" itemid="https://kumar-shridhar.github.io/#person"><span itemprop="name"><strong>Kumar Shridhar</strong></span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Alessandro Stolfo</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Mrinmaya Sachan</span></span></p>
-            <p itemprop="description">Distills Socratic chain-of-thought into cooperating decomposer and solver models, transferring reasoning into substantially smaller language models.</p>
-            <div class="paper__links">
-              <a itemprop="url" href="https://aclanthology.org/2023.findings-acl.441/" target="_blank" rel="noreferrer" aria-label="Read Distilling Reasoning Capabilities into Smaller Language Models">Paper</a>
-              <a href="https://aclanthology.org/2023.findings-acl.441.pdf" target="_blank" rel="noreferrer" aria-label="PDF: Distilling Reasoning Capabilities into Smaller Language Models">PDF</a>
-              <a href="https://github.com/kumar-shridhar/Distiiling-LM" target="_blank" rel="noreferrer" aria-label="Code: Distilling Reasoning Capabilities into Smaller Language Models">Code</a>
-            </div>
-          </div>
-        </li>
-        <li class="paper" id="paper-screws-reasoning-revisions" data-topic="evaluation reasoning" data-year="2023" itemscope itemtype="https://schema.org/ScholarlyArticle" itemid="https://arxiv.org/abs/2309.13075">
-          <time class="paper__year" datetime="2023">2023</time>
-          <div>
-            <p class="paper__venue"><span class="venue-tag venue-tag--arxiv" itemprop="isPartOf" itemscope itemtype="https://schema.org/CreativeWork"><span itemprop="name">arXiv</span></span><span class="paper__status">preprint</span></p>
-            <h3 itemprop="name">SCREWS: A Modular Framework for Reasoning with Revisions</h3>
-            <p class="paper__authors"><span itemprop="author" itemscope itemtype="https://schema.org/Person" itemid="https://kumar-shridhar.github.io/#person"><span itemprop="name"><strong>Kumar Shridhar</strong></span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Harsh Jhamtani</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Hao Fang</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Benjamin Van Durme</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Jason Eisner</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Patrick Xia</span></span></p>
-            <p itemprop="description">Separates reasoning with revisions into sampling, conditional resampling, and selection so a system can explore a new path and reject a harmful revision.</p>
-            <div class="paper__links">
-              <a itemprop="url" href="https://arxiv.org/abs/2309.13075" target="_blank" rel="noreferrer" aria-label="Read SCREWS: A Modular Framework for Reasoning with Revisions">Preprint</a>
-              <a href="https://arxiv.org/pdf/2309.13075" target="_blank" rel="noreferrer" aria-label="PDF: SCREWS: A Modular Framework for Reasoning with Revisions">PDF</a>
-              <a href="https://github.com/kumar-shridhar/Screws" target="_blank" rel="noreferrer" aria-label="Code: SCREWS: A Modular Framework for Reasoning with Revisions">Code</a>
-            </div>
-          </div>
-        </li>
-        <li class="paper" id="paper-big-bench" data-topic="evaluation" data-search="BIG-bench BIG Bench" data-year="2023" itemscope itemtype="https://schema.org/ScholarlyArticle" itemid="https://arxiv.org/abs/2206.04615">
-          <time class="paper__year" datetime="2023">2023</time>
-          <div>
-            <p class="paper__venue"><span class="venue-tag venue-tag--tmlr" itemprop="isPartOf" itemscope itemtype="https://schema.org/CreativeWork"><span itemprop="name">TMLR</span></span><span class="paper__status">peer-reviewed</span></p>
-            <h3 itemprop="name">Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models</h3>
-            <p class="paper__authors">Aarohi Srivastava et al. · includes <span itemprop="author" itemscope itemtype="https://schema.org/Person" itemid="https://kumar-shridhar.github.io/#person"><span itemprop="name"><strong>Kumar Shridhar</strong></span></span></p>
-            <p itemprop="description">Introduces 204 diverse tasks for characterizing scaling behavior, calibration, emerging capabilities, and model limitations.</p>
-            <div class="paper__links">
-              <a itemprop="url" href="https://arxiv.org/abs/2206.04615" target="_blank" rel="noreferrer" aria-label="Read Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models">Paper</a>
-              <a href="https://arxiv.org/pdf/2206.04615" target="_blank" rel="noreferrer" aria-label="PDF: Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models">PDF</a>
-            </div>
-          </div>
-        </li>
-        <li class="paper" id="paper-socratic-subquestions" data-topic="rl reasoning" data-year="2022" itemscope itemtype="https://schema.org/ScholarlyArticle" itemid="https://aclanthology.org/2022.emnlp-main.277/">
-          <time class="paper__year" datetime="2022">2022</time>
-          <div>
-            <p class="paper__venue"><span class="venue-tag venue-tag--emnlp" itemprop="isPartOf" itemscope itemtype="https://schema.org/CreativeWork"><span itemprop="name">EMNLP</span></span><span class="paper__status">peer-reviewed</span></p>
-            <h3 itemprop="name">Automatic Generation of Socratic Subquestions for Teaching Math Word Problems</h3>
-            <p class="paper__authors"><span itemprop="author" itemscope itemtype="https://schema.org/Person" itemid="https://kumar-shridhar.github.io/#person"><span itemprop="name"><strong>Kumar Shridhar</strong></span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Jakub Macina</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Mennatallah El-Assady</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Tanmay Sinha</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Manu Kapur</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Mrinmaya Sachan</span></span></p>
-            <p itemprop="description">Uses conditioned generation and reinforcement learning to produce didactically useful Socratic subquestions for mathematical problem solving.</p>
-            <div class="paper__links">
-              <a itemprop="url" href="https://aclanthology.org/2022.emnlp-main.277/" target="_blank" rel="noreferrer" aria-label="Read Automatic Generation of Socratic Subquestions for Teaching Math Word Problems">Paper</a>
-              <a href="https://aclanthology.org/2022.emnlp-main.277.pdf" target="_blank" rel="noreferrer" aria-label="PDF: Automatic Generation of Socratic Subquestions for Teaching Math Word Problems">PDF</a>
-              <a href="https://github.com/eth-nlped/socratic-generation" target="_blank" rel="noreferrer" aria-label="Code: Automatic Generation of Socratic Subquestions for Teaching Math Word Problems">Code</a>
-            </div>
-          </div>
-        </li>
-        <li class="paper" id="paper-learning-to-drop-out" data-topic="generative-modeling" data-search="VAE variational autoencoder" data-year="2022" itemscope itemtype="https://schema.org/ScholarlyArticle" itemid="https://proceedings.neurips.cc/paper_files/paper/2022/hash/3ed57b293db0aab7cc30c44f45262348-Abstract-Conference.html">
-          <time class="paper__year" datetime="2022">2022</time>
-          <div>
-            <p class="paper__venue"><span class="venue-tag venue-tag--neurips" itemprop="isPartOf" itemscope itemtype="https://schema.org/CreativeWork"><span itemprop="name">NeurIPS</span></span><span class="paper__status">peer-reviewed</span></p>
-            <h3 itemprop="name">Learning to Drop Out: An Adversarial Approach to Training Sequence VAEs</h3>
-            <p class="paper__authors"><span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Djordje Miladinovic</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person" itemid="https://kumar-shridhar.github.io/#person"><span itemprop="name"><strong>Kumar Shridhar</strong></span><sup class="paper__equal" aria-label="Equal contribution" title="Equal contribution">*</sup></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Kushal Jain</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Max Paulus</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Joachim M Buhmann</span></span>, <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Carl Allen</span></span></p>
-            <p itemprop="description">An adversarial dropout strategy improves sequence VAE training by addressing posterior collapse and increasing the information captured in latent representations.</p>
-            <div class="paper__links">
-              <a itemprop="url" href="https://proceedings.neurips.cc/paper_files/paper/2022/hash/3ed57b293db0aab7cc30c44f45262348-Abstract-Conference.html" target="_blank" rel="noreferrer" aria-label="Read Learning to Drop Out: An Adversarial Approach to Training Sequence VAEs">Paper</a>
-            </div>
-          </div>
-        </li>
+    <div class="plain__body">
+      <p class="lead">I’m a research scientist at Datadog in New York, where I post-train language models and long-horizon agents with asynchronous reinforcement learning. I was a core contributor to <a href="#paper-scout">Scout</a>, our model for investigating production incidents. Before that I did a PhD at ETH Zurich on how language models plan, reason and learn from stronger teachers, and helped pre-train <a href="#paper-apertus-open-multilingual-llms">Apertus</a>, an open 70B language model, from scratch.</p>
+      <p>I design the method, write the training code and measure what changed. Then, with the people I work with, I decide whether the next run should change the data, the reward or the test.</p>
+      <p>I publish as Kumar Shridhar. My papers have been cited more than 5,500 times, and my <a href="https://drive.google.com/file/d/1merRZUqp33BpM1I7ZM1DzFn-1TI5zs6u/view?usp=sharing" target="_blank" rel="noreferrer">CV</a> has the rest.</p>
+      <h3 class="vh">Work and study</h3>
+      <ol class="jobs">
+            <li class="ink"><span class="when">Jan 2026 to now</span><p><b>Datadog</b>, New York. Research Scientist. Post-training language models and long-horizon agents with asynchronous reinforcement learning. Core contributor to <a href="#paper-scout">Scout</a>, a model that investigates production incidents.</p></li>
+            <li class="cobalt"><span class="when">Oct 2024 to Dec 2025</span><p><b>Ema AI</b>, Mountain View. ML Researcher. Matching each query to a model on accuracy, latency and inference cost, which became <a href="#paper-select-then-route">Select-then-Route</a>.</p></li>
+            <li class="yellow"><span class="when">2025</span><p><b>Swiss AI Initiative</b>, Switzerland. Open-model collaboration. Contributed to pre-training <a href="#paper-apertus-open-multilingual-llms">Apertus</a> 8B and 70B, released in 2025 and published at ACL 2026.</p></li>
+            <li class="pink"><span class="when">2021 to 2025</span><p><b>ETH Zurich</b>, Zurich. PhD in Computer Science, advised by Mrinmaya Sachan and Nicholas Monath. Agentic pipelines spanning planning, reasoning, distillation and refinement.</p></li>
+            <li class="red"><span class="when">Aug 2023 to Apr 2024</span><p><b>Meta FAIR</b>, Seattle. Student Researcher with Asli Celikyilmaz. Knowing when to refine an answer and when to trust it, which became <a href="#paper-ask-refine-trust">ART</a>.</p></li>
+            <li class="orange"><span class="when">May to Aug 2023</span><p><b>Microsoft Research</b>, Seattle. Research Intern with Patrick Xia. Reasoning with revisions and selection, which became <a href="#paper-screws-reasoning-revisions">SCREWS</a>.</p></li>
+            <li class="sky"><span class="when">Oct 2018 to Aug 2020</span><p><b>BotSupply</b>, Copenhagen. Founding Machine Learning Engineer. Led the ML product behind every customer’s chatbot.</p></li>
       </ol>
-      <p class="paper-empty" id="paperEmpty" hidden>No papers match that search.</p>
-    </section>
-
-    <section class="connect" id="connect" data-reveal>
-      <div>
-        <p class="eyebrow">Contact</p>
-        <h2>Let's build better models.</h2>
-        <p>
-          For research roles, technical conversations, or collaborations in model training and evaluation,
-          get in touch. A little context about the team and the problem is a great place to start.
-        </p>
-        <a class="button button--primary" href="mailto:shridhar.stark@gmail.com" data-inquiry-open>Contact Shridhar</a>
-      </div>
-      <ul class="connect-links" role="list">
-        <li><span>Email</span><a href="mailto:shridhar.stark@gmail.com">shridhar.stark@gmail.com</a></li>
-        <li><span>Scholar</span><a href="https://scholar.google.com/citations?user=rR2qicwAAAAJ&hl=en" target="_blank" rel="noreferrer">Google Scholar</a></li>
-        <li><span>GitHub</span><a href="https://github.com/kumar-shridhar" target="_blank" rel="noreferrer">GitHub</a></li>
-        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/kumar-shridhar" target="_blank" rel="noreferrer">LinkedIn</a></li>
-      </ul>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p>© <span id="year">2026</span> Shridhar. Research in LLM pre-training and post-training.</p>
-    <nav class="footer-links" aria-label="Site resources"><a href="llms.txt">Text profile</a><a href="https://github.com/kumar-shridhar/kumar-shridhar.github.io" target="_blank" rel="noreferrer">Source</a></nav>
-  </footer>
-
-  <dialog class="studio-modal contact-modal" id="studioModal" aria-labelledby="studioModalTitle">
-    <div class="studio-modal__scrim" data-inquiry-close></div>
-    <div class="studio-modal__panel">
-      <div class="studio-form">
-        <header class="studio-form__head">
-          <div>
-            <p class="eyebrow">Contact Shridhar</p>
-            <h2 id="studioModalTitle">Start a conversation.</h2>
-          </div>
-          <button class="studio-modal__close" type="button" data-inquiry-close aria-label="Close contact modal">Close</button>
-        </header>
-
-        <form class="studio-pane is-active" id="studioInquiry">
-          <label class="form-block form-block--wide">
-            <span>Conversation type</span>
-            <select id="inquiryKind">
-              <option>Recruiting / hiring conversation</option>
-              <option>Research collaboration</option>
-              <option>Talk / workshop</option>
-              <option>Advising / review</option>
-            </select>
-          </label>
-          <label class="form-block">
-            <span>Name</span>
-            <input id="inquiryName" type="text" autocomplete="name" placeholder="Your name" />
-          </label>
-          <label class="form-block">
-            <span>Email</span>
-            <input id="inquiryEmail" type="email" autocomplete="email" placeholder="you@example.com" />
-          </label>
-          <label class="form-block form-block--wide">
-            <span>Brief</span>
-            <textarea id="inquiryBrief" rows="5" placeholder="Role, team, model-training scope, timeline, or collaboration idea."></textarea>
-          </label>
-          <div class="studio-actions">
-            <button class="button button--primary button--small" id="prepareInquiry" type="submit">Prepare email</button>
-            <a class="button button--ghost button--small" id="preparedMail" href="mailto:shridhar.stark@gmail.com">Open mail app</a>
-            <p id="inquiryStatus" role="status" aria-live="polite">No data leaves this page until you open your mail app.</p>
-          </div>
-        </form>
-      </div>
+      <dl class="also"><dt>Teaching</dt><dd>Teaching assistant at ETH Zurich for Large Language Models (2022 to 2025) and AI for Education (2021 to 2024).</dd><dt>Reviewing</dt><dd>ICLR, NeurIPS, ICML, EMNLP and ACL Rolling Review.</dd><dt>Open source</dt><dd><a href="https://github.com/kumar-shridhar/PyTorch-BayesianCNN" target="_blank" rel="noreferrer">PyTorch-BayesianCNN</a>, Bayesian convolutional networks with variational inference, has more than 1,500 stars on GitHub.</dd><dt>Before the PhD</dt><dd>Master’s in Computer Science from the University of Kaiserslautern, specializing in machine learning (2020).</dd></dl>
     </div>
-  </dialog>
+  </section>
 
-  <script src="script.js?v=63" defer></script>
+  <section class="plain plain--papers" id="publications" aria-labelledby="papers-title">
+    <div class="plain__head">
+      <h2 id="papers-title">Papers</h2>
+      <p>These are sixteen of them. An asterisk means equal contribution. The full list is on <a href="https://scholar.google.com/citations?user=rR2qicwAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar</a>.</p>
+    </div>
+    <div class="plain__body">
+        <section class="year" aria-labelledby="y2026">
+          <h3 id="y2026">2026</h3>
+          <ul>
+            <li class="paper" id="paper-scout">
+              <h4><a href="https://www.datadoghq.com/blog/ai/introducing-scout-sre-specialized-model-bits-ai/" target="_blank" rel="noreferrer">Scout 1.0: Post-Training a Model for SRE Investigations</a></h4>
+              <p class="paper__by">Datadog AI Research, with <strong>Kumar Shridhar</strong> as a core contributor. <span class="paper__at">Datadog 2026, technical report.</span></p>
+              <p>Datadog’s first model trained for site reliability engineering takes a production alert and works back to its cause. It is an open model, GLM-5.3 Flash, post-trained with asynchronous reinforcement learning on simulated incidents. On Datadog’s own benchmark it matches GPT-6.1 Sol and Claude Opus 5.5 at 3 to 8 times lower estimated inference cost. <span class="paper__more"><a href="https://web-assets.dd-static.net/42588/1792156398-datadog-scout-post_training_a_model_for_sre_investigations-v3.pdf" target="_blank" rel="noreferrer" aria-label="PDF: Scout 1.0: Post-Training a Model for SRE Investigations">PDF</a></span></p>
+            </li>
+            <li class="paper" id="paper-apertus-open-multilingual-llms">
+              <h4><a href="https://aclanthology.org/2026.acl-long.2172/" target="_blank" rel="noreferrer">Apertus: Democratizing Open and Compliant LLMs for Global Language Environments</a></h4>
+              <p class="paper__by">Alejandro Hernández-Cano et al., including <strong>Kumar Shridhar</strong>. <span class="paper__at">ACL 2026.</span></p>
+              <p>Fully open 8B and 70B models, pretrained on 15 trillion tokens in about 1,800 languages, with roughly 40% of the data outside English. Site owners’ crawling opt-outs are honored retroactively, and a Goldfish objective strongly reduces word-for-word recall of the training text. <span class="paper__more"><a href="https://aclanthology.org/2026.acl-long.2172.pdf" target="_blank" rel="noreferrer" aria-label="PDF: Apertus: Democratizing Open and Compliant LLMs for Global Language Environments">PDF</a> <a href="https://huggingface.co/swiss-ai/Apertus-70B-2509" target="_blank" rel="noreferrer" aria-label="Model: Apertus: Democratizing Open and Compliant LLMs for Global Language Environments">Model</a></span></p>
+            </li>
+            <li class="paper" id="paper-humanitys-last-exam">
+              <h4><a href="https://www.nature.com/articles/s41586-025-09962-4" target="_blank" rel="noreferrer">A benchmark of expert-level academic questions to assess AI capabilities</a></h4>
+              <p class="paper__by">Center for AI Safety, Scale AI and the HLE Contributors Consortium, including <strong>Kumar Shridhar</strong>. <span class="paper__at">Nature 2026.</span></p>
+              <p>2,500 expert-written questions across dozens of subjects, each with an answer that is easy to check but hard to look up. When it was released, frontier models scored low on it and were badly calibrated about it. <span class="paper__more"><a href="https://arxiv.org/abs/2501.14249" target="_blank" rel="noreferrer" aria-label="Preprint: A benchmark of expert-level academic questions to assess AI capabilities">Preprint</a></span></p>
+            </li>
+          </ul>
+        </section>
+        <section class="year" aria-labelledby="y2025">
+          <h3 id="y2025">2025</h3>
+          <ul>
+            <li class="paper" id="paper-siked-iterative-knowledge-distillation">
+              <h4><a href="https://aclanthology.org/2025.findings-acl.513/" target="_blank" rel="noreferrer">SIKeD: Self-guided Iterative Knowledge Distillation for Mathematical Reasoning</a></h4>
+              <p class="paper__by">Shivam Adarsh<sup aria-hidden="true">*</sup><span class="vh"> (equal contribution)</span>, <strong>Kumar Shridhar</strong><sup aria-hidden="true">*</sup><span class="vh"> (equal contribution)</span>, Caglar Gulcehre, Nicholas Monath, Mrinmaya Sachan. <span class="paper__at">Findings of ACL 2025.</span></p>
+              <p>Small models distilled from a large one tend to settle on a single way of reasoning. SIKeD mixes the teacher’s solutions with the student’s own on-policy attempts, round after round, so the student keeps several strategies and learns which one suits a task. <span class="paper__more"><a href="https://aclanthology.org/2025.findings-acl.513.pdf" target="_blank" rel="noreferrer" aria-label="PDF: SIKeD: Self-guided Iterative Knowledge Distillation for Mathematical Reasoning">PDF</a> <a href="https://github.com/kumar-shridhar/SIKeD" target="_blank" rel="noreferrer" aria-label="Code: SIKeD: Self-guided Iterative Knowledge Distillation for Mathematical Reasoning">Code</a></span></p>
+            </li>
+            <li class="paper" id="paper-select-then-route">
+              <h4><a href="https://aclanthology.org/2025.emnlp-industry.28/" target="_blank" rel="noreferrer">Select-then-Route: Taxonomy guided Routing for LLMs</a></h4>
+              <p class="paper__by">Soham Shah, <strong>Kumar Shridhar</strong>. <span class="paper__at">EMNLP Industry 2025.</span></p>
+              <p>A taxonomy narrows the pool of models worth asking, then a cascade starts with the cheapest and escalates only when the judges disagree. Across six benchmarks it reaches 94.3% accuracy, against 91.7% for the best single model, at a quarter of the inference cost. <span class="paper__more"><a href="https://aclanthology.org/2025.emnlp-industry.28.pdf" target="_blank" rel="noreferrer" aria-label="PDF: Select-then-Route: Taxonomy guided Routing for LLMs">PDF</a></span></p>
+            </li>
+            <li class="paper" id="paper-sample-consistency-calibration">
+              <h4><a href="https://ojs.aaai.org/index.php/AAAI/article/view/34120" target="_blank" rel="noreferrer">Calibrating Large Language Models with Sample Consistency</a></h4>
+              <p class="paper__by">Qing Lyu<sup aria-hidden="true">*</sup><span class="vh"> (equal contribution)</span>, <strong>Kumar Shridhar</strong><sup aria-hidden="true">*</sup><span class="vh"> (equal contribution)</span>, Chaitanya Malaviya, Li Zhang, Yanai Elazar, Niket Tandon, Marianna Apidianaki, Mrinmaya Sachan, Chris Callison-Burch. <span class="paper__at">AAAI 2025.</span></p>
+              <p>Ask a model the same question several times, and how far its answers agree tells you how much to trust it. Measured this way, confidence is better calibrated than with earlier post-hoc methods on nine reasoning datasets. Instruction tuning makes calibration harder. <span class="paper__more"><a href="https://ojs.aaai.org/index.php/AAAI/article/download/34120/36275" target="_blank" rel="noreferrer" aria-label="PDF: Calibrating Large Language Models with Sample Consistency">PDF</a></span></p>
+            </li>
+            <li class="paper" id="paper-first-step-advantage">
+              <h4><a href="https://aclanthology.org/2025.findings-acl.42/" target="_blank" rel="noreferrer">First-Step Advantage: Importance of Starting Right in Multi-Step Math Reasoning</a></h4>
+              <p class="paper__by">Kushal Jain, Moritz Miller, Niket Tandon, <strong>Kumar Shridhar</strong>. <span class="paper__at">Findings of ACL 2025.</span></p>
+              <p>Small models often know how to solve a problem but start it wrong. Guidance from a larger model lifts 7B models by up to 24 points on GSM8K, and QuestCoT, where the small model first asks itself how to begin, gains up to 6 without any help. <span class="paper__more"><a href="https://aclanthology.org/2025.findings-acl.42.pdf" target="_blank" rel="noreferrer" aria-label="PDF: First-Step Advantage: Importance of Starting Right in Multi-Step Math Reasoning">PDF</a></span></p>
+            </li>
+            <li class="paper" id="paper-bigcodearena">
+              <h4><a href="https://arxiv.org/abs/2510.08697" target="_blank" rel="noreferrer">BigCodeArena: Unveiling More Reliable Human Preferences in Code Generation via Execution</a></h4>
+              <p class="paper__by">Terry Yue Zhuo et al., including <strong>Kumar Shridhar</strong>. <span class="paper__at">arXiv 2025, preprint.</span></p>
+              <p>Judging generated code by reading it is hard, so this arena runs it. More than 14,000 conversations across 10 models yielded over 4,700 multi-turn comparisons, and most models judge code better once they can see what it does. <span class="paper__more"><a href="https://arxiv.org/pdf/2510.08697" target="_blank" rel="noreferrer" aria-label="PDF: BigCodeArena: Unveiling More Reliable Human Preferences in Code Generation via Execution">PDF</a></span></p>
+            </li>
+          </ul>
+        </section>
+        <section class="year" aria-labelledby="y2024">
+          <h3 id="y2024">2024</h3>
+          <ul>
+            <li class="paper" id="paper-ask-refine-trust">
+              <h4><a href="https://aclanthology.org/2024.naacl-long.327/" target="_blank" rel="noreferrer">The ART of LLM Refinement: Ask, Refine, and Trust</a></h4>
+              <p class="paper__by"><strong>Kumar Shridhar</strong>, Koustuv Sinha, Andrew Cohen, Tianlu Wang, Ping Yu, Ramakanth Pasunuru, Mrinmaya Sachan, Jason Weston, Asli Celikyilmaz. <span class="paper__at">NAACL 2024, oral.</span></p>
+              <p>Language models are poor judges of their own reasoning. ART lets a much smaller model ask whether an answer needs refining, then decide whether to trust the refined version. It gains 5 points over self-refinement on GSM8K and StrategyQA. <span class="paper__more"><a href="https://aclanthology.org/2024.naacl-long.327.pdf" target="_blank" rel="noreferrer" aria-label="PDF: The ART of LLM Refinement: Ask, Refine, and Trust">PDF</a></span></p>
+            </li>
+            <li class="paper" id="paper-decomposition-offline-rl">
+              <h4><a href="https://arxiv.org/abs/2402.01812" target="_blank" rel="noreferrer">Distilling LLMs’ Decomposition Abilities into Compact Language Models</a></h4>
+              <p class="paper__by">Denis Tarasov, <strong>Kumar Shridhar</strong>. <span class="paper__at">ICML Workshops 2024, workshop paper.</span></p>
+              <p>Breaking a problem into parts is a skill that compact models often lack. A larger model’s feedback becomes a dataset of sub-questions, and offline reinforcement learning teaches a compact model to ask them. The dataset and baselines are public. <span class="paper__more"><a href="https://arxiv.org/pdf/2402.01812" target="_blank" rel="noreferrer" aria-label="PDF: Distilling LLMs’ Decomposition Abilities into Compact Language Models">PDF</a> <a href="https://github.com/DT6A/GSM8K-AI-SubQ" target="_blank" rel="noreferrer" aria-label="Code: Distilling LLMs’ Decomposition Abilities into Compact Language Models">Code</a></span></p>
+            </li>
+            <li class="paper" id="paper-smart-meta-strategy-agent">
+              <h4><a href="https://arxiv.org/abs/2410.16128" target="_blank" rel="noreferrer">SMART: Self-learning Meta-strategy Agent for Reasoning Tasks</a></h4>
+              <p class="paper__by">Rongxing Liu<sup aria-hidden="true">*</sup><span class="vh"> (equal contribution)</span>, <strong>Kumar Shridhar</strong><sup aria-hidden="true">*</sup><span class="vh"> (equal contribution)</span>, Manish Prajapat, Patrick Xia, Mrinmaya Sachan. <span class="paper__at">arXiv 2024, preprint.</span></p>
+              <p>Choosing how to reason is treated as a Markov decision process, so reinforcement learning can teach a model to pick the right strategy on its first attempt. That adds 15 points on GSM8K with a single inference pass. <span class="paper__more"><a href="https://arxiv.org/pdf/2410.16128" target="_blank" rel="noreferrer" aria-label="PDF: SMART: Self-learning Meta-strategy Agent for Reasoning Tasks">PDF</a> <a href="https://github.com/kumar-shridhar/SMART/" target="_blank" rel="noreferrer" aria-label="Code: SMART: Self-learning Meta-strategy Agent for Reasoning Tasks">Code</a></span></p>
+            </li>
+          </ul>
+        </section>
+        <section class="year" aria-labelledby="y2023">
+          <h3 id="y2023">2023</h3>
+          <ul>
+            <li class="paper" id="paper-distilling-reasoning-capabilities">
+              <h4><a href="https://aclanthology.org/2023.findings-acl.441/" target="_blank" rel="noreferrer">Distilling Reasoning Capabilities into Smaller Language Models</a></h4>
+              <p class="paper__by"><strong>Kumar Shridhar</strong><sup aria-hidden="true">*</sup><span class="vh"> (equal contribution)</span>, Alessandro Stolfo<sup aria-hidden="true">*</sup><span class="vh"> (equal contribution)</span>, Mrinmaya Sachan. <span class="paper__at">Findings of ACL 2023.</span></p>
+              <p>Two small models learn to work together, one splitting a problem into sub-questions and the other answering them. Small models improve by more than 70% over the baselines, and in some cases GPT-2 Large beats a model ten times its size. <span class="paper__more"><a href="https://aclanthology.org/2023.findings-acl.441.pdf" target="_blank" rel="noreferrer" aria-label="PDF: Distilling Reasoning Capabilities into Smaller Language Models">PDF</a> <a href="https://github.com/kumar-shridhar/Distiiling-LM" target="_blank" rel="noreferrer" aria-label="Code: Distilling Reasoning Capabilities into Smaller Language Models">Code</a></span></p>
+            </li>
+            <li class="paper" id="paper-screws-reasoning-revisions">
+              <h4><a href="https://arxiv.org/abs/2309.13075" target="_blank" rel="noreferrer">SCREWS: A Modular Framework for Reasoning with Revisions</a></h4>
+              <p class="paper__by"><strong>Kumar Shridhar</strong>, Harsh Jhamtani, Hao Fang, Benjamin Van Durme, Jason Eisner, Patrick Xia. <span class="paper__at">arXiv 2023, preprint.</span></p>
+              <p>Revising an answer can introduce new errors. SCREWS splits the process into sampling, conditional resampling and selection, so a system can try a different method and still go back to the original. Both turn out to matter. <span class="paper__more"><a href="https://arxiv.org/pdf/2309.13075" target="_blank" rel="noreferrer" aria-label="PDF: SCREWS: A Modular Framework for Reasoning with Revisions">PDF</a> <a href="https://github.com/kumar-shridhar/Screws" target="_blank" rel="noreferrer" aria-label="Code: SCREWS: A Modular Framework for Reasoning with Revisions">Code</a></span></p>
+            </li>
+            <li class="paper" id="paper-big-bench">
+              <h4><a href="https://arxiv.org/abs/2206.04615" target="_blank" rel="noreferrer">Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models</a></h4>
+              <p class="paper__by">Aarohi Srivastava et al., including <strong>Kumar Shridhar</strong>. <span class="paper__at">TMLR 2023.</span></p>
+              <p>204 tasks from 450 authors at 132 institutions, chosen to be beyond the language models of the time. Accuracy and calibration both improve with scale, but stay poor in absolute terms and well below human raters. <span class="paper__more"><a href="https://arxiv.org/pdf/2206.04615" target="_blank" rel="noreferrer" aria-label="PDF: Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models">PDF</a> <a href="https://github.com/google/BIG-bench" target="_blank" rel="noreferrer" aria-label="Code: Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models">Code</a></span></p>
+            </li>
+          </ul>
+        </section>
+        <section class="year" aria-labelledby="y2022">
+          <h3 id="y2022">2022</h3>
+          <ul>
+            <li class="paper" id="paper-socratic-subquestions">
+              <h4><a href="https://aclanthology.org/2022.emnlp-main.277/" target="_blank" rel="noreferrer">Automatic Generation of Socratic Subquestions for Teaching Math Word Problems</a></h4>
+              <p class="paper__by"><strong>Kumar Shridhar</strong><sup aria-hidden="true">*</sup><span class="vh"> (equal contribution)</span>, Jakub Macina<sup aria-hidden="true">*</sup><span class="vh"> (equal contribution)</span>, Mennatallah El-Assady, Tanmay Sinha, Manu Kapur, Mrinmaya Sachan. <span class="paper__at">EMNLP 2022.</span></p>
+              <p>Can a language model ask the questions a good tutor would? With input conditioning and reinforcement learning, its sub-questions improve a math solver. In a small study with people, whether they helped depended on how hard the problem was. <span class="paper__more"><a href="https://aclanthology.org/2022.emnlp-main.277.pdf" target="_blank" rel="noreferrer" aria-label="PDF: Automatic Generation of Socratic Subquestions for Teaching Math Word Problems">PDF</a> <a href="https://github.com/eth-nlped/socratic-generation" target="_blank" rel="noreferrer" aria-label="Code: Automatic Generation of Socratic Subquestions for Teaching Math Word Problems">Code</a></span></p>
+            </li>
+            <li class="paper" id="paper-learning-to-drop-out">
+              <h4><a href="https://proceedings.neurips.cc/paper_files/paper/2022/hash/3ed57b293db0aab7cc30c44f45262348-Abstract-Conference.html" target="_blank" rel="noreferrer">Learning to Drop Out: An Adversarial Approach to Training Sequence VAEs</a></h4>
+              <p class="paper__by">Đorđe Miladinović<sup aria-hidden="true">*</sup><span class="vh"> (equal contribution)</span>, <strong>Kumar Shridhar</strong><sup aria-hidden="true">*</sup><span class="vh"> (equal contribution)</span>, Kushal Jain, Max B. Paulus, Joachim M. Buhmann, Mrinmaya Sachan, Carl Allen. <span class="paper__at">NeurIPS 2022.</span></p>
+              <p>Sequence VAEs tend to ignore their latent space. Here an adversary learns which words to hide from the decoder, instead of dropping them at random, and both the language modeling and the information stored in the latents improve. <span class="paper__more"><a href="https://proceedings.neurips.cc/paper_files/paper/2022/file/3ed57b293db0aab7cc30c44f45262348-Paper-Conference.pdf" target="_blank" rel="noreferrer" aria-label="PDF: Learning to Drop Out: An Adversarial Approach to Training Sequence VAEs">PDF</a></span></p>
+            </li>
+          </ul>
+        </section>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p>The dots follow the method of <a href="https://katagami.ai/code-art/pointillism" target="_blank" rel="noreferrer">Pointillism</a> by arni, from Katagami. The letters are <a href="https://software.sil.org/andika/" target="_blank" rel="noreferrer">Andika</a>, which was drawn for people learning to read.</p>
+    <p><a href="#hero">Back to the top</a> <a href="llms.txt">Text version</a> <a href="https://github.com/kumar-shridhar/kumar-shridhar.github.io" target="_blank" rel="noreferrer">Source</a> <span>Updated December 2026</span></p>
+  </footer>
 </body>
 </html>

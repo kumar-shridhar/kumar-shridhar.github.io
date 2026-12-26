@@ -1,9 +1,9 @@
 # Shridhar
 
-> LLM researcher working across pre-training, post-training, and agentic systems. Research Scientist at Datadog in New York, ETH Zurich PhD, and contributor to pre-training the Apertus open foundation models.
+> Research Scientist at Datadog in New York, working on LLM post-training, asynchronous reinforcement learning and long-horizon agents. Core contributor to Scout, Datadog’s model for SRE investigations. PhD from ETH Zurich, and contributor to pre-training the Apertus open foundation models.
 
 Canonical profile: https://kumar-shridhar.github.io/
-Last updated: 2026-09-24
+Last updated: 2026-12-26
 Public name: Shridhar
 Publication name: Kumar Shridhar
 Also known as: Shridhar Kumar
@@ -11,148 +11,231 @@ Email: shridhar.stark@gmail.com
 Google Scholar: https://scholar.google.com/citations?user=rR2qicwAAAAJ&hl=en
 GitHub: https://github.com/kumar-shridhar
 LinkedIn: https://www.linkedin.com/in/kumar-shridhar
-X / Twitter: https://twitter.com/JupyterAI
+X: https://x.com/JupyterAI
 CV: https://drive.google.com/file/d/1merRZUqp33BpM1I7ZM1DzFn-1TI5zs6u/view?usp=sharing
 
-## Research profile
+## The short version
 
-Shridhar's research connects how models solve complex problems, learn from feedback, and are trained and evaluated at scale. During his PhD at ETH Zurich, he worked on agentic pipelines spanning planning, reasoning, distillation, and refinement. His experience includes pre-training Apertus, reasoning and post-training methods, efficient model routing, and collaborative LLM benchmarks.
+I’m a research scientist at Datadog in New York, where I post-train language models and long-horizon agents with asynchronous reinforcement learning. I was a core contributor to Scout, our model for investigating production incidents. Before that I did a PhD at ETH Zurich on how language models plan, reason and learn from stronger teachers, and helped pre-train Apertus, an open 70B language model, from scratch.
 
-At Datadog, he works on LLM post-training, asynchronous reinforcement learning, and long-horizon agents: the environments agents act in, rewards and verifiers that assess their behavior, and training systems that use feedback to improve models. Current-role descriptions are first-party profile information; the published results below describe the cited methods and collaborations.
+I design the method, write the training code and measure what changed. Then, with the people I work with, I decide whether the next run should change the data, the reward or the test.
 
-His work spans designing learning methods, implementing training experiments, evaluating changes in model behavior, and collaborating with researchers and engineers to improve training data, reward signals, and evaluation.
+I publish as Kumar Shridhar. My papers have been cited more than 5,500 times, and my CV has the rest.
+
+The description of the current role is first-party profile information. The results below describe the cited papers and collaborations.
 
 ## Experience
 
-- Datadog, 2026-present: Research Scientist; LLM post-training, asynchronous RL, and long-horizon agents. New York.
-- Ema AI, 2025: Research on model routing across accuracy, latency, and inference cost; Select-then-Route.
-- ETH Zurich, 2021-2025: PhD research in planning, reasoning, decomposition, knowledge distillation, refinement, and evaluation.
-- Meta FAIR: Research internship on selective refinement and trust; ART.
-- Microsoft Research: Research internship on reasoning with revisions and selection; SCREWS.
-- Swiss AI Initiative: Contributed to pre-training Apertus; co-author on the technical report for open multilingual 8B and 70B models. Models released in 2025; ACL publication in 2026. This was a collaborative model release.
+- Datadog, Jan 2026 to now, New York: Research Scientist. Post-training language models and long-horizon agents with asynchronous reinforcement learning. Core contributor to Scout, a model that investigates production incidents.
+- Ema AI, Oct 2024 to Dec 2025, Mountain View: ML Researcher. Matching each query to a model on accuracy, latency and inference cost, which became Select-then-Route.
+- Swiss AI Initiative, 2025, Switzerland: Open-model collaboration. Contributed to pre-training Apertus 8B and 70B, released in 2025 and published at ACL 2026.
+- ETH Zurich, 2021 to 2025, Zurich: PhD in Computer Science, advised by Mrinmaya Sachan and Nicholas Monath. Agentic pipelines spanning planning, reasoning, distillation and refinement.
+- Meta FAIR, Aug 2023 to Apr 2024, Seattle: Student Researcher with Asli Celikyilmaz. Knowing when to refine an answer and when to trust it, which became ART.
+- Microsoft Research, May to Aug 2023, Seattle: Research Intern with Patrick Xia. Reasoning with revisions and selection, which became SCREWS.
+- BotSupply, Oct 2018 to Aug 2020, Copenhagen: Founding Machine Learning Engineer. Led the ML product behind every customer’s chatbot.
+
+- Teaching: Teaching assistant at ETH Zurich for Large Language Models (2022 to 2025) and AI for Education (2021 to 2024).
+- Reviewing: ICLR, NeurIPS, ICML, EMNLP and ACL Rolling Review.
+- Open source: PyTorch-BayesianCNN, Bayesian convolutional networks with variational inference, has more than 1,500 stars on GitHub.
+- Before the PhD: Master’s in Computer Science from the University of Kaiserslautern, specializing in machine learning (2020).
 
 ## Selected results
 
-- Pre-training: Contributed to Apertus, the open 8B and 70B model family pretrained on 15 trillion tokens. Source: https://aclanthology.org/2026.acl-long.2172/
-- Select-then-Route: 94.3% accuracy versus 91.7% for the best single model, with 4x lower inference cost across six benchmarks. Source: https://aclanthology.org/2025.emnlp-industry.28/
-- ART: reported gains of five points over self-refinement baselines on two multi-step reasoning tasks. Source: https://aclanthology.org/2024.naacl-long.327/
-- Evaluation: Contributions to Humanity's Last Exam (HLE), BIG-bench, and BigCodeArena span expert-level knowledge, diverse language-model capabilities, and execution-based code evaluation. The selected publication entries below distinguish authorship from consortium contribution and link to the original sources.
+- Scout: 3 to 8× lower estimated inference cost. At a matching score to GPT-6.1 Sol and Claude Opus 5.5 on AlertEval, Datadog’s internal benchmark of real incidents. Role: Core contributor. Source: https://www.datadoghq.com/blog/ai/introducing-scout-sre-specialized-model-bits-ai/
+- Apertus: 15 trillion tokens. Pre-training data behind fully open 8B and 70B models, in about 1,800 languages. Role: Pre-training contributor. Source: https://aclanthology.org/2026.acl-long.2172/
+- Select-then-Route: 4× lower inference cost. With 94.3% accuracy across six benchmarks, where the best single model reaches 91.7%. Role: Co-author. Source: https://aclanthology.org/2025.emnlp-industry.28/
+- First-Step Advantage: +24 points at best. For 7B models on GSM8K, when a larger model shows them how to start. Role: Last author. Source: https://aclanthology.org/2025.findings-acl.42/
+- SMART: +15 points. On GSM8K, by learning to choose the right strategy on the first attempt. Role: Equal first author. Source: https://arxiv.org/abs/2410.16128
+- ART: +5 points. Over self-refinement on GSM8K and StrategyQA, with a much smaller model deciding what to trust. Role: First author, NAACL oral. Source: https://aclanthology.org/2024.naacl-long.327/
+- Evaluation: 3 shared benchmarks. Humanity’s Last Exam, BIG-bench and BigCodeArena test expert knowledge, broad ability, and code that has to run. Role: Contributor.
 
-First-author work includes reasoning distillation, Socratic Subquestions, ART, and SCREWS. Equal-contribution work includes SIKeD, Calibrating Large Language Models with Sample Consistency, SMART, and Learning to Drop Out. These roles are recorded in the bylines below.
+First author: ART and SCREWS. Shared first authorship (equal contribution): Socratic CoT, Socratic Subquestions, SIKeD, Calibrating Large Language Models with Sample Consistency, SMART, and Learning to Drop Out. Last author: First-Step Advantage. For Humanity's Last Exam the role is consortium contributor.
 
-SIKeD is iterative knowledge distillation using on-policy student generations. It is distinct from the offline reinforcement-learning decomposition work and SMART's reinforcement-learning approach. Preprints, workshop papers, peer-reviewed papers, and large collaborations are labelled separately below.
+SIKeD is iterative knowledge distillation using on-policy student generations. It is distinct from the offline reinforcement-learning decomposition work and from SMART's reinforcement-learning approach.
+
+## The story
+
+On the page this is told in pictures. Every picture is made of the same 57,223 dots, which move from one to the next.
+
+Hi, I’m Shridhar. I teach machines…
+
+In the past, I have worked on pre-training LLMs, distilling reasoning in smaller models and training time series foundation models and decision models.
+
+### …to talk,
+
+(Picture: a row of colorful houses on the Nyhavn canal in Copenhagen with a wooden boat in front, and a speech bubble above the roofs.)
+
+Copenhagen, 2018. My first pupils were chatbots. I was the founding machine learning engineer at BotSupply, four years before ChatGPT, and led the machine learning behind every customer’s bot.
+
+### …to plan,
+
+(Picture: a white duck on the shore of Lake Zurich with sixteen eggs in the grass. The eggs change as the problem is solved.)
+
+Zurich, 2022. Janet’s ducks lay 16 eggs a day. She eats three, bakes with four and sells the rest for $2 each. How much does she make in a day?
+
+You’re the teacher, so you can’t just say it. What should the machine work out first?
+
+First, how many eggs she sells: sixteen less three less four is nine. Then nine at $2 each is $18.
+
+Those questions are from figure 1 of our paper. For my PhD at ETH Zurich I taught language models to plan like that, one question at a time. Later we trained two small models, one to plan and one to solve, and in some tests the pair beat a model ten times the size.
+
+### …to reason,
+
+(Picture: the Matterhorn at sunrise with a trail of red footsteps that leaves a meadow and gets stuck on the wrong face. Once the first step is fixed, the trail reaches the summit.)
+
+Still Switzerland. That’s the Matterhorn, which is also the small tooth over my shoulder in the photo at the top. The footsteps are a small language model reasoning its way up. It knows the mountain, but it set off the wrong way and every step followed the last.
+
+We tried this with school math. Correcting only the first step took a 7B model from 40% to 49%. Correcting only the third made it worse than leaving it alone.
+
+So we taught small models to ask themselves how to start, and to pick a method before using one. SIKeD makes sure they have more than one to pick from.
+
+### …to refine,
+
+(Picture: Seattle at sunset with Mount Rainier behind it. In the middle stands the Space Needle, which turns into the Eiffel Tower and then a giraffe when the machine is asked if it is sure.)
+
+Seattle, 2023. What’s the tall thing in the picture?
+
+Ask a language model to refine its answer and it will often talk itself out of a right one. I spent a year in Seattle on that.
+
+At Microsoft Research we built SCREWS, which can try again and still go back to what it said first. At Meta FAIR we built ART, in which a much smaller model decides when to refine and which answer to trust.
+
+There’s a simpler test, too. Ask the same thing several times and see whether the answer holds.
+
+### …to route,
+
+(Picture: three raised hands, one small, one medium and one large, in yellow, red and blue sleeves.)
+
+Mountain View, 2024. Three pupils know the answer. Large is the smartest and by far the most expensive. Who gets the question?
+
+At Ema AI we built a router that does this for language models. It starts with the cheapest one that might do and moves up only when the answers look shaky. It got 94.3% right where the best single model got 91.7%, for a quarter of the cost.
+
+### …to understand,
+
+(Picture: an eye chart on a yellow wall. Its twenty-one letters come from many different scripts, and the biggest is from Hindi. A red ring marks one letter at a time.)
+
+Switzerland, 2025. With the Swiss AI Initiative we pre-trained a 70B language model from scratch. It’s called Apertus, and it has read around 1,800 languages. How far down the chart can you get?
+
+Most language models do most of their reading in English. About 40% of what Apertus read was in other languages. The name is Latin for open, and the weights, the training code and the recipe for the data are all public. It took 15 trillion tokens and a lot of people, and I was one of them.
+
+I’ve helped set a few exams as well: Humanity’s Last Exam, BIG-bench and BigCodeArena.
+
+### and now, to finish what they start.
+
+(Picture: midtown Manhattan at dusk from across the East River, with a small ferry crossing slowly towards the right.)
+
+New York, now. That ferry has one job: get across. It scores a point when it docks and nothing before.
+
+At Datadog I post-train language models and agents for jobs like that one. A pre-trained model has read a great deal and never held a job. Post-training is where it learns to use tools, take many steps and see the work through.
+
+I work on simulations for agents to practice in, rewards that can tell a good result from one that only looks good, and asynchronous reinforcement learning, which keeps training while the long jobs are still running.
+
+We post-trained Scout this way, and I was a core contributor. It finds out why a system broke, and in our tests it matches GPT-6.1 Sol and Claude Opus 5.5 at 3 to 8 times lower cost.
 
 ## Selected publications and collaborations
 
-* denotes equal contribution.
+* denotes equal contribution. Preprints, workshop papers, peer-reviewed papers and large collaborations are labelled separately.
 
-- 2026 | ACL / peer-reviewed | Apertus: Democratizing Open and Compliant LLMs for Global Language Environments
-  Authors / contributors: Alejandro Hernández-Cano et al. · includes Kumar Shridhar
-  Summary: Presents fully open 8B and 70B multilingual models pretrained on 15 trillion tokens, with reproducible artifacts and explicit attention to data compliance.
-  Source: https://aclanthology.org/2026.acl-long.2172/
-  Resources: PDF: https://aclanthology.org/2026.acl-long.2172.pdf | Model: https://huggingface.co/swiss-ai/Apertus-70B-2509
+- 2026 | Datadog | technical report | Scout 1.0: Post-Training a Model for SRE Investigations
+  Authors: Datadog AI Research, with Kumar Shridhar as a core contributor
+  Summary: Datadog’s first model trained for site reliability engineering takes a production alert and works back to its cause. It is an open model, GLM-5.3 Flash, post-trained with asynchronous reinforcement learning on simulated incidents. On Datadog’s own benchmark it matches GPT-6.1 Sol and Claude Opus 5.5 at 3 to 8 times lower estimated inference cost.
+  Links: Blog post: https://www.datadoghq.com/blog/ai/introducing-scout-sre-specialized-model-bits-ai/ | PDF: https://web-assets.dd-static.net/42588/1792156398-datadog-scout-post_training_a_model_for_sre_investigations-v3.pdf
+  Profile entry: https://kumar-shridhar.github.io/#paper-scout
+
+- 2026 | ACL | peer-reviewed | Apertus: Democratizing Open and Compliant LLMs for Global Language Environments
+  Authors: Alejandro Hernández-Cano et al., including Kumar Shridhar
+  Summary: Fully open 8B and 70B models, pretrained on 15 trillion tokens in about 1,800 languages, with roughly 40% of the data outside English. Site owners’ crawling opt-outs are honored retroactively, and a Goldfish objective strongly reduces word-for-word recall of the training text.
+  Links: Paper: https://aclanthology.org/2026.acl-long.2172/ | PDF: https://aclanthology.org/2026.acl-long.2172.pdf | Model: https://huggingface.co/swiss-ai/Apertus-70B-2509
   Profile entry: https://kumar-shridhar.github.io/#paper-apertus-open-multilingual-llms
 
-- 2026 | Nature / peer-reviewed | A benchmark of expert-level academic questions to assess AI capabilities
-  Authors / contributors: Center for AI Safety, Scale AI, and the HLE Contributors Consortium · Kumar Shridhar is a consortium contributor
-  Summary: Builds a 2,500-question expert-level multimodal benchmark spanning dozens of subjects to measure frontier capability and calibration.
-  Source: https://www.nature.com/articles/s41586-025-09962-4
+- 2026 | Nature | peer-reviewed | A benchmark of expert-level academic questions to assess AI capabilities
+  Authors: Center for AI Safety, Scale AI and the HLE Contributors Consortium, including Kumar Shridhar
+  Summary: 2,500 expert-written questions across dozens of subjects, each with an answer that is easy to check but hard to look up. When it was released, frontier models scored low on it and were badly calibrated about it.
+  Links: Paper: https://www.nature.com/articles/s41586-025-09962-4 | Preprint: https://arxiv.org/abs/2501.14249
   Profile entry: https://kumar-shridhar.github.io/#paper-humanitys-last-exam
 
-- 2025 | Findings of ACL / peer-reviewed | SIKeD: Self-guided Iterative Knowledge Distillation for Mathematical Reasoning
-  Authors / contributors: Shivam Adarsh, Kumar Shridhar*, Caglar Gulcehre, Nicholas Monath, Mrinmaya Sachan
-  Summary: Combines teacher data with a smaller model’s own on-policy generations so the student can learn multiple reasoning strategies and select among them task by task.
-  Source: https://aclanthology.org/2025.findings-acl.513/
-  Resources: PDF: https://aclanthology.org/2025.findings-acl.513.pdf | Code: https://github.com/kumar-shridhar/SIKeD
+- 2025 | Findings of ACL | peer-reviewed | SIKeD: Self-guided Iterative Knowledge Distillation for Mathematical Reasoning
+  Authors: Shivam Adarsh*, Kumar Shridhar*, Caglar Gulcehre, Nicholas Monath, Mrinmaya Sachan
+  Summary: Small models distilled from a large one tend to settle on a single way of reasoning. SIKeD mixes the teacher’s solutions with the student’s own on-policy attempts, round after round, so the student keeps several strategies and learns which one suits a task.
+  Links: Paper: https://aclanthology.org/2025.findings-acl.513/ | PDF: https://aclanthology.org/2025.findings-acl.513.pdf | Code: https://github.com/kumar-shridhar/SIKeD
   Profile entry: https://kumar-shridhar.github.io/#paper-siked-iterative-knowledge-distillation
 
-- 2025 | EMNLP Industry / peer-reviewed | Select-then-Route: Taxonomy guided Routing for LLMs
-  Authors / contributors: Soham Shah, Kumar Shridhar
-  Summary: Narrows candidate models with a learned taxonomy and then routes through a confidence-based cascade, improving accuracy while reducing inference cost across six benchmarks.
-  Source: https://aclanthology.org/2025.emnlp-industry.28/
-  Resources: PDF: https://aclanthology.org/2025.emnlp-industry.28.pdf
+- 2025 | EMNLP Industry | peer-reviewed | Select-then-Route: Taxonomy guided Routing for LLMs
+  Authors: Soham Shah, Kumar Shridhar
+  Summary: A taxonomy narrows the pool of models worth asking, then a cascade starts with the cheapest and escalates only when the judges disagree. Across six benchmarks it reaches 94.3% accuracy, against 91.7% for the best single model, at a quarter of the inference cost.
+  Links: Paper: https://aclanthology.org/2025.emnlp-industry.28/ | PDF: https://aclanthology.org/2025.emnlp-industry.28.pdf
   Profile entry: https://kumar-shridhar.github.io/#paper-select-then-route
 
-- 2025 | AAAI / peer-reviewed | Calibrating Large Language Models with Sample Consistency
-  Authors / contributors: Qing Lyu, Kumar Shridhar*, Chaitanya Malaviya, Li Zhang, Yanai Elazar, Niket Tandon, Marianna Apidianaki, Mrinmaya Sachan, Chris Callison-Burch
-  Summary: Derives confidence from consistency across sampled generations and evaluates calibration across eleven language models and nine reasoning datasets.
-  Source: https://ojs.aaai.org/index.php/AAAI/article/view/34120
-  Resources: PDF: https://ojs.aaai.org/index.php/AAAI/article/download/34120/36275
+- 2025 | AAAI | peer-reviewed | Calibrating Large Language Models with Sample Consistency
+  Authors: Qing Lyu*, Kumar Shridhar*, Chaitanya Malaviya, Li Zhang, Yanai Elazar, Niket Tandon, Marianna Apidianaki, Mrinmaya Sachan, Chris Callison-Burch
+  Summary: Ask a model the same question several times, and how far its answers agree tells you how much to trust it. Measured this way, confidence is better calibrated than with earlier post-hoc methods on nine reasoning datasets. Instruction tuning makes calibration harder.
+  Links: Paper: https://ojs.aaai.org/index.php/AAAI/article/view/34120 | PDF: https://ojs.aaai.org/index.php/AAAI/article/download/34120/36275
   Profile entry: https://kumar-shridhar.github.io/#paper-sample-consistency-calibration
 
-- 2025 | Findings of ACL / peer-reviewed | First-Step Advantage: Importance of Starting Right in Multi-Step Math Reasoning
-  Authors / contributors: Kushal Jain, Moritz Miller, Niket Tandon, Kumar Shridhar
-  Summary: Studies the leverage of the first reasoning step and trains smaller models to ask how a solution should begin before generating the full rationale.
-  Source: https://aclanthology.org/2025.findings-acl.42/
-  Resources: PDF: https://aclanthology.org/2025.findings-acl.42.pdf
+- 2025 | Findings of ACL | peer-reviewed | First-Step Advantage: Importance of Starting Right in Multi-Step Math Reasoning
+  Authors: Kushal Jain, Moritz Miller, Niket Tandon, Kumar Shridhar
+  Summary: Small models often know how to solve a problem but start it wrong. Guidance from a larger model lifts 7B models by up to 24 points on GSM8K, and QuestCoT, where the small model first asks itself how to begin, gains up to 6 without any help.
+  Links: Paper: https://aclanthology.org/2025.findings-acl.42/ | PDF: https://aclanthology.org/2025.findings-acl.42.pdf
   Profile entry: https://kumar-shridhar.github.io/#paper-first-step-advantage
 
-- 2025 | arXiv / preprint | BigCodeArena: Unveiling More Reliable Human Preferences in Code Generation via Execution
-  Authors / contributors: Terry Yue Zhuo et al. · includes Kumar Shridhar
-  Summary: Introduces an execution-backed human evaluation platform for code generation, grounded in more than 14,000 coding conversations and 4,700 multi-turn preferences.
-  Source: https://arxiv.org/abs/2510.08697
-  Resources: PDF: https://arxiv.org/pdf/2510.08697
+- 2025 | arXiv | preprint | BigCodeArena: Unveiling More Reliable Human Preferences in Code Generation via Execution
+  Authors: Terry Yue Zhuo et al., including Kumar Shridhar
+  Summary: Judging generated code by reading it is hard, so this arena runs it. More than 14,000 conversations across 10 models yielded over 4,700 multi-turn comparisons, and most models judge code better once they can see what it does.
+  Links: Preprint: https://arxiv.org/abs/2510.08697 | PDF: https://arxiv.org/pdf/2510.08697
   Profile entry: https://kumar-shridhar.github.io/#paper-bigcodearena
 
-- 2024 | NAACL / peer-reviewed | The ART of LLM Refinement: Ask, Refine, and Trust
-  Authors / contributors: Kumar Shridhar, Koustuv Sinha, Andrew Cohen, Tianlu Wang, Ping Yu, Ramakanth Pasunuru, Mrinmaya Sachan, Jason Weston, Asli Celikyilmaz
-  Summary: Learns when a language model should revise an answer and whether the revision should be trusted, separating refinement from the decision to accept it.
-  Source: https://aclanthology.org/2024.naacl-long.327/
-  Resources: PDF: https://aclanthology.org/2024.naacl-long.327.pdf
+- 2024 | NAACL | peer-reviewed, oral | The ART of LLM Refinement: Ask, Refine, and Trust
+  Authors: Kumar Shridhar, Koustuv Sinha, Andrew Cohen, Tianlu Wang, Ping Yu, Ramakanth Pasunuru, Mrinmaya Sachan, Jason Weston, Asli Celikyilmaz
+  Summary: Language models are poor judges of their own reasoning. ART lets a much smaller model ask whether an answer needs refining, then decide whether to trust the refined version. It gains 5 points over self-refinement on GSM8K and StrategyQA.
+  Links: Paper: https://aclanthology.org/2024.naacl-long.327/ | PDF: https://aclanthology.org/2024.naacl-long.327.pdf
   Profile entry: https://kumar-shridhar.github.io/#paper-ask-refine-trust
 
-- 2024 | ICML Workshops / workshop paper | Distilling LLMs’ Decomposition Abilities into Compact Language Models
-  Authors / contributors: Denis Tarasov, Kumar Shridhar
-  Summary: Uses offline reinforcement learning and larger-model feedback to teach compact language models how to decompose complex reasoning problems.
-  Source: https://arxiv.org/abs/2402.01812
-  Resources: PDF: https://arxiv.org/pdf/2402.01812 | Code: https://github.com/DT6A/GSM8K-AI-SubQ
+- 2024 | ICML Workshops | workshop paper | Distilling LLMs’ Decomposition Abilities into Compact Language Models
+  Authors: Denis Tarasov, Kumar Shridhar
+  Summary: Breaking a problem into parts is a skill that compact models often lack. A larger model’s feedback becomes a dataset of sub-questions, and offline reinforcement learning teaches a compact model to ask them. The dataset and baselines are public.
+  Links: Paper: https://arxiv.org/abs/2402.01812 | PDF: https://arxiv.org/pdf/2402.01812 | Code: https://github.com/DT6A/GSM8K-AI-SubQ
   Profile entry: https://kumar-shridhar.github.io/#paper-decomposition-offline-rl
 
-- 2024 | arXiv / preprint | SMART: Self-learning Meta-strategy Agent for Reasoning Tasks
-  Authors / contributors: Rongxing Liu, Kumar Shridhar*, Manish Prajapat, Patrick Xia, Mrinmaya Sachan
-  Summary: Models reasoning-strategy selection as a Markov decision process and uses reinforcement learning so a model can internalize which strategy works for each task.
-  Source: https://arxiv.org/abs/2410.16128
-  Resources: PDF: https://arxiv.org/pdf/2410.16128 | Code: https://github.com/kumar-shridhar/SMART/
+- 2024 | arXiv | preprint | SMART: Self-learning Meta-strategy Agent for Reasoning Tasks
+  Authors: Rongxing Liu*, Kumar Shridhar*, Manish Prajapat, Patrick Xia, Mrinmaya Sachan
+  Summary: Choosing how to reason is treated as a Markov decision process, so reinforcement learning can teach a model to pick the right strategy on its first attempt. That adds 15 points on GSM8K with a single inference pass.
+  Links: Preprint: https://arxiv.org/abs/2410.16128 | PDF: https://arxiv.org/pdf/2410.16128 | Code: https://github.com/kumar-shridhar/SMART/
   Profile entry: https://kumar-shridhar.github.io/#paper-smart-meta-strategy-agent
 
-- 2023 | Findings of ACL / peer-reviewed | Distilling Reasoning Capabilities into Smaller Language Models
-  Authors / contributors: Kumar Shridhar, Alessandro Stolfo, Mrinmaya Sachan
-  Summary: Distills Socratic chain-of-thought into cooperating decomposer and solver models, transferring reasoning into substantially smaller language models.
-  Source: https://aclanthology.org/2023.findings-acl.441/
-  Resources: PDF: https://aclanthology.org/2023.findings-acl.441.pdf | Code: https://github.com/kumar-shridhar/Distiiling-LM
+- 2023 | Findings of ACL | peer-reviewed | Distilling Reasoning Capabilities into Smaller Language Models
+  Authors: Kumar Shridhar*, Alessandro Stolfo*, Mrinmaya Sachan
+  Summary: Two small models learn to work together, one splitting a problem into sub-questions and the other answering them. Small models improve by more than 70% over the baselines, and in some cases GPT-2 Large beats a model ten times its size.
+  Links: Paper: https://aclanthology.org/2023.findings-acl.441/ | PDF: https://aclanthology.org/2023.findings-acl.441.pdf | Code: https://github.com/kumar-shridhar/Distiiling-LM
   Profile entry: https://kumar-shridhar.github.io/#paper-distilling-reasoning-capabilities
 
-- 2023 | arXiv / preprint | SCREWS: A Modular Framework for Reasoning with Revisions
-  Authors / contributors: Kumar Shridhar, Harsh Jhamtani, Hao Fang, Benjamin Van Durme, Jason Eisner, Patrick Xia
-  Summary: Separates reasoning with revisions into sampling, conditional resampling, and selection so a system can explore a new path and reject a harmful revision.
-  Source: https://arxiv.org/abs/2309.13075
-  Resources: PDF: https://arxiv.org/pdf/2309.13075 | Code: https://github.com/kumar-shridhar/Screws
+- 2023 | arXiv | preprint | SCREWS: A Modular Framework for Reasoning with Revisions
+  Authors: Kumar Shridhar, Harsh Jhamtani, Hao Fang, Benjamin Van Durme, Jason Eisner, Patrick Xia
+  Summary: Revising an answer can introduce new errors. SCREWS splits the process into sampling, conditional resampling and selection, so a system can try a different method and still go back to the original. Both turn out to matter.
+  Links: Preprint: https://arxiv.org/abs/2309.13075 | PDF: https://arxiv.org/pdf/2309.13075 | Code: https://github.com/kumar-shridhar/Screws
   Profile entry: https://kumar-shridhar.github.io/#paper-screws-reasoning-revisions
 
-- 2023 | TMLR / peer-reviewed | Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models
-  Authors / contributors: Aarohi Srivastava et al. · includes Kumar Shridhar
-  Summary: Introduces 204 diverse tasks for characterizing scaling behavior, calibration, emerging capabilities, and model limitations.
-  Source: https://arxiv.org/abs/2206.04615
-  Resources: PDF: https://arxiv.org/pdf/2206.04615
+- 2023 | TMLR | peer-reviewed | Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models
+  Authors: Aarohi Srivastava et al., including Kumar Shridhar
+  Summary: 204 tasks from 450 authors at 132 institutions, chosen to be beyond the language models of the time. Accuracy and calibration both improve with scale, but stay poor in absolute terms and well below human raters.
+  Links: Paper: https://arxiv.org/abs/2206.04615 | PDF: https://arxiv.org/pdf/2206.04615 | Code: https://github.com/google/BIG-bench
   Profile entry: https://kumar-shridhar.github.io/#paper-big-bench
 
-- 2022 | EMNLP / peer-reviewed | Automatic Generation of Socratic Subquestions for Teaching Math Word Problems
-  Authors / contributors: Kumar Shridhar, Jakub Macina, Mennatallah El-Assady, Tanmay Sinha, Manu Kapur, Mrinmaya Sachan
-  Summary: Uses conditioned generation and reinforcement learning to produce didactically useful Socratic subquestions for mathematical problem solving.
-  Source: https://aclanthology.org/2022.emnlp-main.277/
-  Resources: PDF: https://aclanthology.org/2022.emnlp-main.277.pdf | Code: https://github.com/eth-nlped/socratic-generation
+- 2022 | EMNLP | peer-reviewed | Automatic Generation of Socratic Subquestions for Teaching Math Word Problems
+  Authors: Kumar Shridhar*, Jakub Macina*, Mennatallah El-Assady, Tanmay Sinha, Manu Kapur, Mrinmaya Sachan
+  Summary: Can a language model ask the questions a good tutor would? With input conditioning and reinforcement learning, its sub-questions improve a math solver. In a small study with people, whether they helped depended on how hard the problem was.
+  Links: Paper: https://aclanthology.org/2022.emnlp-main.277/ | PDF: https://aclanthology.org/2022.emnlp-main.277.pdf | Code: https://github.com/eth-nlped/socratic-generation
   Profile entry: https://kumar-shridhar.github.io/#paper-socratic-subquestions
 
-- 2022 | NeurIPS / peer-reviewed | Learning to Drop Out: An Adversarial Approach to Training Sequence VAEs
-  Authors / contributors: Djordje Miladinovic, Kumar Shridhar*, Kushal Jain, Max Paulus, Joachim M Buhmann, Carl Allen
-  Summary: An adversarial dropout strategy improves sequence VAE training by addressing posterior collapse and increasing the information captured in latent representations.
-  Source: https://proceedings.neurips.cc/paper_files/paper/2022/hash/3ed57b293db0aab7cc30c44f45262348-Abstract-Conference.html
+- 2022 | NeurIPS | peer-reviewed | Learning to Drop Out: An Adversarial Approach to Training Sequence VAEs
+  Authors: Đorđe Miladinović*, Kumar Shridhar*, Kushal Jain, Max B. Paulus, Joachim M. Buhmann, Mrinmaya Sachan, Carl Allen
+  Summary: Sequence VAEs tend to ignore their latent space. Here an adversary learns which words to hide from the decoder, instead of dropping them at random, and both the language modeling and the information stored in the latents improve.
+  Links: Paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/3ed57b293db0aab7cc30c44f45262348-Abstract-Conference.html | PDF: https://proceedings.neurips.cc/paper_files/paper/2022/file/3ed57b293db0aab7cc30c44f45262348-Paper-Conference.pdf
   Profile entry: https://kumar-shridhar.github.io/#paper-learning-to-drop-out
 
 ## Profile sections
 
-- Research story and experience: https://kumar-shridhar.github.io/#story
+- Story: https://kumar-shridhar.github.io/#story
+- Short version and experience: https://kumar-shridhar.github.io/#experience
 - Publications: https://kumar-shridhar.github.io/#publications
 - Contact: https://kumar-shridhar.github.io/#connect
 
-The site contains a selected record. Google Scholar and the CV link above provide broader research and career context.
+This is a selected record. Google Scholar and the CV above give the full one.
